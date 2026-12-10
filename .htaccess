@@ -1,0 +1,57 @@
+# Apache 301 redirects: keep every existing Google ranking on the old URL
+RewriteEngine On
+
+Redirect 301 /managed-services /managed-services.html
+Redirect 301 /technical-infrastructure /technical-infrastructure.html
+Redirect 301 /cyber-safeguarding /cyber-safeguarding.html
+Redirect 301 /audit-compliance /audit-compliance.html
+Redirect 301 /installation-services /technical-infrastructure.html
+Redirect 301 /cloud-services /technical-infrastructure.html
+Redirect 301 /it-consultancy /audit-compliance.html
+Redirect 301 /contact /contact.html
+Redirect 301 /hertfordshire-school-it-support /hertfordshire-school-it-support.html
+Redirect 301 /essex-school-it-support /essex-school-it-support.html
+Redirect 301 /cambridgeshire-school-it-support /cambridgeshire-school-it-support.html
+Redirect 301 /london-school-it-support /london-school-it-support.html
+Redirect 301 /net-academies-trust /net-academies-trust.html
+Redirect 301 /tenterfield-nursery-school /tenterfield-nursery-school.html
+Redirect 301 /spellbrook-school /spellbrook-school.html
+Redirect 301 /classroom-technology /classroom-technology.html
+Redirect 301 /devices-for-learning-and-staff /devices-for-learning-and-staff.html
+Redirect 301 /curriculum-and-learning-platforms /curriculum-and-learning-platforms.html
+Redirect 301 /wi-fi /wi-fi.html
+Redirect 301 /networking-and-infrastructure /networking-and-infrastructure.html
+Redirect 301 /it-governance-and-compliance /it-governance-and-compliance.html
+Redirect 301 /it-audits-and-planning /it-audits-and-planning.html
+Redirect 301 /mdm-and-device-management /mdm-and-device-management.html
+Redirect 301 /security-and-access /security-and-access.html
+Redirect 301 /safeguarding-and-monitoring /safeguarding-and-monitoring.html
+Redirect 301 /support-and-service /support-and-service.html
+Redirect 301 /sign-in-and-visitor-management /sign-in-and-visitor-management.html
+Redirect 301 /gate-and-entrance-systems /gate-and-entrance-systems.html
+Redirect 301 /school-it-support-hatfield /hertfordshire-school-it-support.html
+Redirect 301 /school-it-support-welwyn-garden-city /hertfordshire-school-it-support.html
+Redirect 301 /school-it-support-stevenage /hertfordshire-school-it-support.html
+Redirect 301 /copy-of-hertfordshire /hertfordshire-school-it-support.html
+Redirect 301 /data-backup /technical-infrastructure.html
+Redirect 301 /dfe-cyber-security-standards-schools /cyber-safeguarding.html
+Redirect 301 /inquiry-services-page /contact.html
+Redirect 301 /case-studies /index.html#work
+Redirect 301 /blog /index.html
+Redirect 301 /privacy-policy /privacy-policy.html
+Redirect 301 /buckhursthill-school /index.html#work
+Redirect 301 /thomas-willingale-school /index.html#work
+Redirect 301 /bentfield-primary-school /index.html#work
+Redirect 301 /blog /blog.html
+Redirect 301 /post/beyond-the-checklist-are-you-actually-meeting-the-dfe-s-digital-standards /blog-beyond-the-checklist-are-you-actually-meeting-the-dfe-s-digital-standards.html
+Redirect 301 /post/beyond-the-firewall-cyber-security-gaps-uk-schools-miss /blog-beyond-the-firewall-cyber-security-gaps-uk-schools-miss.html
+Redirect 301 /post/dfe-filtering-monitoring-standards-schools /blog-dfe-filtering-monitoring-standards-schools.html
+Redirect 301 /post/how-to-pass-the-dfe-cyber-security-standards-a-practical-guide-for-herts-essex-school-leaders /blog-how-to-pass-the-dfe-cyber-security-standards-a-practical-guide-for-herts-essex-school-leaders.html
+Redirect 301 /post/kcsie-school-it-audit-hertfordshire-essex /blog-kcsie-school-it-audit-hertfordshire-essex.html
+Redirect 301 /post/microsoft-intune-for-schools /blog-microsoft-intune-for-schools.html
+Redirect 301 /post/post-dfe-cyber-security-standards-checklist /blog-post-dfe-cyber-security-standards-checklist.html
+Redirect 301 /post/school-it-support-hertfordshire /blog-school-it-support-hertfordshire.html
+
+# Force the canonical host (adjust if you use the non-www domain)
+RewriteCond %{HTTP_HOST} ^dcad\.co\.uk [NC]
+RewriteRule ^(.*)$ https://www.dcad.co.uk/$1 [R=301,L]

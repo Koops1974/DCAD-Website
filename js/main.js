@@ -1,93 +1,79 @@
 (function () {
   "use strict";
 
-  var head = document.getElementById("head");
+  var head = document.querySelector(".head");
   var nav = document.getElementById("nav");
   var burger = document.getElementById("burger");
-  var svg = document.querySelector(".school");
+  var map = document.getElementById("schoolMap");
   var label = document.getElementById("zoneLabel");
-  var cards = Array.prototype.slice.call(document.querySelectorAll(".svc"));
-  var pinned = null;
+  var hots = Array.prototype.slice.call(document.querySelectorAll(".hot"));
+  var tiles = Array.prototype.slice.call(document.querySelectorAll(".tile[data-slug]"));
 
-  var ZONE_NAMES = {
-    "z-class": "Classrooms &amp; interactive displays",
-    "z-ict": "ICT suite &amp; device fleet",
-    "z-hall": "Main hall &amp; performance space",
-    "z-wifi": "Roof &amp; campus-wide Wi-Fi",
-    "z-server": "Server &amp; network room",
-    "z-office": "Staff / IT office &amp; support base",
-    "z-cctv": "CCTV &amp; safeguarding monitoring",
-    "z-doors": "Main entrance &amp; door access",
-    "z-visitor": "Reception &amp; visitor sign-in",
-    "z-gate": "School gate &amp; site boundary",
-    "z-park": "Car park &amp; perimeter",
-    "z-pitch": "Playing fields &amp; outdoor coverage",
-    "z-sign": "Site signage &amp; approach"
-  };
-
-  /* sticky header shadow */
+  /* ---------- sticky header ---------- */
   function onScroll() {
     if (head) head.classList.toggle("is-stuck", window.scrollY > 8);
   }
   window.addEventListener("scroll", onScroll, { passive: true });
   onScroll();
 
-  /* mobile nav */
+  /* ---------- mobile nav ---------- */
   if (burger && nav) {
     burger.addEventListener("click", function () {
       var open = nav.classList.toggle("open");
       burger.setAttribute("aria-expanded", open ? "true" : "false");
     });
-    nav.addEventListener("click", function (e) {
-      if (e.target.tagName === "A") {
-        nav.classList.remove("open");
-        burger.setAttribute("aria-expanded", "false");
-      }
+  }
+
+  /* ---------- map <-> service tile sync ---------- */
+  var DEFAULT_LABEL = "Thirteen services, one joined-up view of your site";
+
+  function pairs() {
+    var bySlug = {};
+    hots.forEach(function (h) {
+      var slug = h.getAttribute("data-slug");
+      (bySlug[slug] = bySlug[slug] || {}).hot = h;
+    });
+    tiles.forEach(function (t) {
+      var slug = t.getAttribute("data-slug");
+      (bySlug[slug] = bySlug[slug] || {}).tile = t;
+    });
+    return bySlug;
+  }
+
+  var INDEX = pairs();
+
+  function describe(slug) {
+    var entry = INDEX[slug] || {};
+    var name = entry.hot ? entry.hot.getAttribute("aria-label") : "";
+    var one = entry.tile ? entry.tile.querySelector("p").textContent.trim() : "";
+    return (name ? "<strong>" + name + "</strong> — " : "") + one;
+  }
+
+  function focus(slug) {
+    Object.keys(INDEX).forEach(function (k) {
+      var e = INDEX[k];
+      if (e.hot) e.hot.classList.toggle("lit", k === slug);
+      if (e.tile) e.tile.classList.toggle("lit", k === slug);
+    });
+    if (map) map.classList.toggle("has-focus", !!slug);
+    if (label) label.innerHTML = slug ? describe(slug) : DEFAULT_LABEL;
+  }
+
+  function bind(el) {
+    var slug = el.getAttribute("data-slug");
+    ["mouseenter", "focus"].forEach(function (ev) {
+      el.addEventListener(ev, function () { focus(slug); });
+    });
+    ["mouseleave", "blur"].forEach(function (ev) {
+      el.addEventListener(ev, function () { focus(null); });
     });
   }
 
-  /* ---------- interactive school diagram ---------- */
-  function litZone(zoneId) {
-    if (!svg) return;
-    var groups = svg.querySelectorAll(".zone");
-    if (!zoneId) {
-      svg.classList.remove("has-focus");
-      Array.prototype.forEach.call(groups, function (g) { g.classList.remove("lit"); });
-      if (label) label.innerHTML = "All zones active — pick a service to isolate it";
-      return;
-    }
-    svg.classList.add("has-focus");
-    Array.prototype.forEach.call(groups, function (g) {
-      g.classList.toggle("lit", g.id === zoneId);
-    });
-    if (label) label.innerHTML = ZONE_NAMES[zoneId] || "Service zone highlighted";
-  }
+  hots.forEach(bind);
+  tiles.forEach(bind);
 
-  cards.forEach(function (card) {
-    var zone = card.getAttribute("data-zone");
-
-    card.addEventListener("mouseenter", function () { if (!pinned) litZone(zone); });
-    card.addEventListener("mouseleave", function () { if (!pinned) litZone(null); });
-    card.addEventListener("focus", function () { if (!pinned) litZone(zone); });
-    card.addEventListener("blur", function () { if (!pinned) litZone(null); });
-
-    card.addEventListener("click", function () {
-      if (pinned === card) {
-        pinned = null;
-        card.classList.remove("is-active");
-        litZone(null);
-      } else {
-        cards.forEach(function (c) { c.classList.remove("is-active"); });
-        pinned = card;
-        card.classList.add("is-active");
-        litZone(zone);
-      }
-    });
-
-    card.addEventListener("keydown", function (e) {
-      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); card.click(); }
-      if (e.key === "Escape" && pinned) { pinned.classList.remove("is-active"); pinned = null; litZone(null); }
-    });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") focus(null);
   });
 
   /* ---------- scroll reveal ---------- */
@@ -101,35 +87,157 @@
           io.unobserve(el);
         }
       });
-    }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
+    }, { threshold: 0.1, rootMargin: "0px 0px -40px 0px" });
     Array.prototype.forEach.call(revealables, function (el) { io.observe(el); });
   } else {
     Array.prototype.forEach.call(revealables, function (el) { el.classList.add("in"); });
   }
 
-  /* ---------- contact form ---------- */
+  /* ---------- contact form (Formspree) ---------- */
   var form = document.getElementById("form");
   var status = document.getElementById("formStatus");
+
   if (form && status) {
+    var action = form.getAttribute("action") || "";
+    var configured = action.indexOf("REPLACE_WITH_FORMSPREE_ID") === -1 && action.indexOf("formspree.io") !== -1;
+
+    var at = document.getElementById("submittedAt");
+    if (at) at.value = new Date().toISOString();
+
+    var need = document.getElementById("need");
+    var subject = document.getElementById("subject");
+    var labelFor = function (value) {
+      var opt = need.querySelector('option[value="' + value + '"]');
+      return opt ? opt.textContent : value;
+    };
+    var labelField = document.getElementById("serviceLabel");
+    var syncSubject = function () {
+      var text = labelFor(need.value);
+      if (subject) subject.value = "School enquiry — " + text;
+      if (labelField) labelField.value = text;
+    };
+
+    var wanted = new URLSearchParams(window.location.search).get("service");
+    if (wanted && need) {
+      var has = Array.prototype.some.call(need.options, function (o) { return o.value === wanted; });
+      if (has) need.value = wanted;
+    }
+    syncSubject();
+    if (need) need.addEventListener("change", syncSubject);
+
+    var setError = function (msg) {
+      status.classList.add("is-error");
+      status.textContent = msg;
+    };
+
     form.addEventListener("submit", function (e) {
       e.preventDefault();
-      var name = form.name.value.trim();
-      var email = form.email.value.trim();
-      var message = form.message.value.trim();
-      if (!name || !email || !message) {
-        status.textContent = "Please add your name, email and a short message.";
-        status.classList.add("is-error");
-        return;
-      }
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-        status.textContent = "That email address doesn't look right.";
-        status.classList.add("is-error");
-        return;
-      }
       status.classList.remove("is-error");
-      status.textContent = "Thanks " + name.split(" ")[0] + " — your enquiry is logged. An engineer will reply within one working day.";
-      form.reset();
+
+      var pick = function (n) { var f = form.elements[n]; return f ? f.value.trim() : ""; };
+      if (pick("_gotcha")) return;
+
+      if (!configured) {
+        setError("This form is not connected yet — add your Formspree ID in tools/build-pages.py and rebuild.");
+        return;
+      }
+      if (!pick("school") || !pick("name") || !pick("email") || !pick("message")) {
+        setError("Please complete school, your name, email and a short message.");
+        return;
+      }
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(pick("email"))) {
+        setError("That email address doesn't look right.");
+        return;
+      }
+
+      var first = pick("name").split(" ")[0];
+      var btn = document.getElementById("formSubmit");
+      if (btn) { btn.disabled = true; btn.textContent = "Sending…"; }
+      if (at) at.value = new Date().toISOString();
+
+      fetch(action, {
+        method: "POST",
+        headers: { Accept: "application/json" },
+        body: new FormData(form)
+      }).then(function (res) {
+        if (res.ok) {
+          form.classList.add("is-sent");
+          form.reset();
+          syncSubject();
+          status.textContent = "Thanks " + first + " — your enquiry has been sent. An engineer will reply within one working day.";
+        }
+        return res.json().then(function (data) {
+          if (!res.ok) {
+            var fields = data && data.errors ? data.errors.map(function (x) { return x.message; }).join(" ") : "";
+            setError("We couldn't send that. " + (fields || "Please email info@dcad.co.uk or call 03300 553 993."));
+          }
+        });
+      }).catch(function () {
+        setError("Network problem — the enquiry was not sent. Please email info@dcad.co.uk or call 03300 553 993.");
+      }).finally(function () {
+        if (btn) { btn.disabled = false; btn.textContent = "Send enquiry"; }
+      });
     });
+  }
+
+  /* ---------- WhatsApp chat widget ---------- */
+  var wa = document.getElementById("wa");
+  if (wa) {
+    var bubble = document.getElementById("waBubble");
+    var card = document.getElementById("waCard");
+    var closeBtn = document.getElementById("waClose");
+    var start = document.getElementById("waStart");
+    var BASE = "https://wa.me/447947192628";
+    var open = false;
+
+    function setLink(text) {
+      if (!start) return;
+      start.href = text ? BASE + "?text=" + encodeURIComponent(text) : BASE;
+    }
+
+    function show() {
+      open = true;
+      card.hidden = false;
+      bubble.setAttribute("aria-expanded", "true");
+      wa.classList.add("is-open");
+    }
+    function hide() {
+      open = false;
+      card.hidden = true;
+      bubble.setAttribute("aria-expanded", "false");
+      wa.classList.remove("is-open");
+    }
+    function toggle() { open ? hide() : show(); }
+
+    if (bubble) bubble.addEventListener("click", function () {
+      show();
+      try { sessionStorage.setItem("dcadWaSeen", "1"); } catch (e) {}
+    });
+    if (closeBtn) closeBtn.addEventListener("click", hide);
+
+    Array.prototype.forEach.call(wa.querySelectorAll(".wa__quick button"), function (b) {
+      b.addEventListener("click", function () {
+        setLink(b.getAttribute("data-wa"));
+        Array.prototype.forEach.call(wa.querySelectorAll(".wa__quick button"), function (o) { o.classList.remove("is-on"); });
+        b.classList.add("is-on");
+      });
+    });
+
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && open) hide();
+    });
+
+    /* auto pop the panel after 30 seconds, once per browser session */
+    var seen = false;
+    try { seen = !!sessionStorage.getItem("dcadWaSeen"); } catch (e) {}
+    if (!seen && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      setTimeout(function () {
+        if (!open && !seen) {
+          show();
+          try { sessionStorage.setItem("dcadWaSeen", "1"); } catch (e) {}
+        }
+      }, 30000);
+    }
   }
 
   /* ---------- footer year ---------- */

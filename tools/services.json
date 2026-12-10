@@ -1,0 +1,785 @@
+{
+ "services": [
+  {
+   "num": "01",
+   "slug": "classroom-technology",
+   "title": "Classroom Technology",
+   "icon": "i-monitor",
+   "accent": "teal",
+   "pillar": "Technical Infrastructure",
+   "one": "Make technology a natural part of teaching, not a barrier to it.",
+   "scope": [
+    "Interactive panels",
+    "Audio and visual solutions",
+    "Classroom devices",
+    "Installation and support"
+   ],
+   "help": [
+    "Interactive panels and classroom displays",
+    "Audio and visual systems",
+    "Wireless screen sharing and classroom connectivity",
+    "Installation, configuration and staff training"
+   ],
+   "benefits": [
+    "Consistent classroom experience",
+    "Less lesson time lost to technical issues",
+    "Better access to digital teaching resources"
+   ],
+   "start": "Review existing displays, room layouts, connectivity and staff confidence.",
+   "related": [
+    "devices-for-learning-and-staff",
+    "curriculum-and-learning-platforms",
+    "support-and-service"
+   ],
+   "box": [
+    24.87,
+    5.86,
+    13.35,
+    15.33
+   ]
+  },
+  {
+   "num": "02",
+   "slug": "devices-for-learning-and-staff",
+   "title": "Devices for Learning &amp; Staff",
+   "icon": "i-laptop",
+   "accent": "blue",
+   "pillar": "Managed Services",
+   "one": "Equip pupils and staff with devices that fit their roles and the school budget.",
+   "scope": [
+    "Laptops and PCs",
+    "Tablets (iPad / Android)",
+    "1:1 and shared devices",
+    "Lifecycle and repairs"
+   ],
+   "help": [
+    "Laptops, desktops and Chromebooks",
+    "Tablets and shared device schemes",
+    "Device procurement and deployment",
+    "Repairs, warranties and lifecycle planning"
+   ],
+   "benefits": [
+    "Reliable access to learning",
+    "Predictable replacement costs",
+    "Consistent device configurations"
+   ],
+   "start": "Assess device age, curriculum requirements, accessibility and replacement priorities.",
+   "related": [
+    "mdm-and-device-management",
+    "curriculum-and-learning-platforms",
+    "it-audits-and-planning"
+   ],
+   "box": [
+    39.06,
+    5.86,
+    13.67,
+    15.33
+   ]
+  },
+  {
+   "num": "03",
+   "slug": "curriculum-and-learning-platforms",
+   "title": "Curriculum &amp; Learning Platforms",
+   "icon": "i-cap",
+   "accent": "blue",
+   "pillar": "Managed Services",
+   "one": "Connect teaching, collaboration and administration through well-managed digital platforms.",
+   "scope": [
+    "Microsoft 365 / Google Workspace",
+    "LMS and teaching tools",
+    "Safeguarding in learning",
+    "EdTech advice and rollout"
+   ],
+   "help": [
+    "Microsoft 365 and Google Workspace",
+    "Learning platforms and classroom tools",
+    "Identity, permissions and account lifecycle",
+    "Staff training and adoption"
+   ],
+   "benefits": [
+    "Simpler collaboration",
+    "Better managed access",
+    "Reduced administrative workload"
+   ],
+   "start": "Review licences, tenant settings, account provisioning and curriculum needs.",
+   "related": [
+    "mdm-and-device-management",
+    "safeguarding-and-monitoring",
+    "support-and-service"
+   ],
+   "box": [
+    53.39,
+    5.86,
+    14.32,
+    15.33
+   ]
+  },
+  {
+   "num": "04",
+   "slug": "wi-fi",
+   "title": "Wi-Fi",
+   "icon": "i-wifi",
+   "accent": "blue",
+   "pillar": "Technical Infrastructure",
+   "one": "Deliver dependable wireless coverage across classrooms, offices and shared spaces.",
+   "scope": [
+    "Robust, high-performance wireless",
+    "Secure segregated networks (staff, pupils, guests)",
+    "Coverage, monitoring and support"
+   ],
+   "help": [
+    "Wireless surveys and coverage planning",
+    "Managed access points",
+    "Separate staff, pupil and guest networks",
+    "Guest portals and access passes"
+   ],
+   "benefits": [
+    "Reliable connectivity",
+    "Controlled visitor access",
+    "Capacity for busy classrooms"
+   ],
+   "start": "Review coverage, capacity, interference, authentication and network segregation.",
+   "related": [
+    "networking-and-infrastructure",
+    "security-and-access",
+    "it-audits-and-planning"
+   ],
+   "box": [
+    68.49,
+    5.86,
+    12.7,
+    15.33
+   ]
+  },
+  {
+   "num": "05",
+   "slug": "networking-and-infrastructure",
+   "title": "Networking &amp; Infrastructure",
+   "icon": "i-net",
+   "accent": "teal",
+   "pillar": "Technical Infrastructure",
+   "one": "Build a resilient foundation for every connected system in the school.",
+   "scope": [
+    "Switching, cabling and Wi-Fi integration",
+    "Reliable, scalable design",
+    "On-site and remote monitoring",
+    "Resilient and secure"
+   ],
+   "help": [
+    "Managed switches and structured cabling",
+    "Network design and VLAN segregation",
+    "Firewall and broadband coordination",
+    "Infrastructure monitoring and documentation"
+   ],
+   "benefits": [
+    "Reduced downtime",
+    "Clearer troubleshooting",
+    "Scalable and secure infrastructure"
+   ],
+   "start": "Review switch capacity, cabling, network diagrams, resilience and firewall rules.",
+   "related": [
+    "wi-fi",
+    "security-and-access",
+    "it-audits-and-planning"
+   ],
+   "box": [
+    82.03,
+    5.86,
+    17.25,
+    15.33
+   ]
+  },
+  {
+   "num": "06",
+   "slug": "it-governance-and-compliance",
+   "title": "IT Governance &amp; Compliance",
+   "icon": "i-shield",
+   "accent": "purple",
+   "pillar": "Audit &amp; Compliance",
+   "one": "Give school leaders visibility and control over technology, risk and ongoing responsibilities.",
+   "scope": [
+    "Policies and procedures",
+    "GDPR and data protection",
+    "Online safety and filtering",
+    "Keeping Children Safe in Education (KCSIE)"
+   ],
+   "help": [
+    "IT policies and procedures",
+    "Data protection and security governance support",
+    "Filtering and monitoring governance",
+    "Asset, supplier and contract oversight"
+   ],
+   "benefits": [
+    "Clear accountability",
+    "Evidence for leadership and governors",
+    "Better informed decisions"
+   ],
+   "start": "Review policies, ownership, review dates, evidence and outstanding risks against applicable requirements.",
+   "related": [
+    "it-audits-and-planning",
+    "safeguarding-and-monitoring",
+    "mdm-and-device-management"
+   ],
+   "box": [
+    1.3,
+    24.9,
+    16.28,
+    15.92
+   ]
+  },
+  {
+   "num": "07",
+   "slug": "it-audits-and-planning",
+   "title": "IT Audits &amp; Planning",
+   "icon": "i-clip",
+   "accent": "purple",
+   "pillar": "Audit &amp; Compliance",
+   "one": "Understand where the school stands today and build a practical improvement plan.",
+   "scope": [
+    "Independent IT audits",
+    "Risk and compliance checks",
+    "Recommendations and roadmaps",
+    "Budgeting and lifecycle planning"
+   ],
+   "help": [
+    "Independent IT audits",
+    "Infrastructure, security and policy reviews",
+    "Prioritised action plans",
+    "Budgeting and lifecycle roadmaps"
+   ],
+   "benefits": [
+    "Clear priorities",
+    "Evidence-based investment",
+    "Trackable improvements"
+   ],
+   "start": "Agree scope, gather evidence, inspect systems and produce a prioritised action register.",
+   "related": [
+    "it-governance-and-compliance",
+    "networking-and-infrastructure",
+    "support-and-service"
+   ],
+   "box": [
+    1.04,
+    42.29,
+    16.93,
+    15.92
+   ]
+  },
+  {
+   "num": "08",
+   "slug": "mdm-and-device-management",
+   "title": "MDM &amp; Device Management",
+   "icon": "i-gear",
+   "accent": "purple",
+   "pillar": "Managed Services",
+   "one": "Manage school devices centrally throughout their working life.",
+   "scope": [
+    "Central device management (Intune, Jamf, Google)",
+    "App and update deployment",
+    "Security and compliance",
+    "Remote support and control"
+   ],
+   "help": [
+    "Microsoft Intune, Jamf and Google device management",
+    "Application and update deployment",
+    "Device configuration and compliance policies",
+    "Remote support and device retirement"
+   ],
+   "benefits": [
+    "Consistent security settings",
+    "Simpler deployment",
+    "Reduced manual administration"
+   ],
+   "start": "Review enrolment, policies, ownership, updates and device compliance.",
+   "related": [
+    "devices-for-learning-and-staff",
+    "security-and-access",
+    "curriculum-and-learning-platforms"
+   ],
+   "box": [
+    0.98,
+    59.77,
+    16.93,
+    16.89
+   ]
+  },
+  {
+   "num": "09",
+   "slug": "security-and-access",
+   "title": "Security &amp; Access",
+   "icon": "i-lock",
+   "accent": "blue",
+   "pillar": "Cyber &amp; Safeguarding",
+   "one": "Help protect the school site with controlled access and appropriate security systems.",
+   "scope": [
+    "Gate and door entry systems",
+    "Access control and fobs",
+    "Visitor management and sign in",
+    "CCTV (where required)"
+   ],
+   "help": [
+    "Door access control and fobs",
+    "Gate and intercom integration",
+    "CCTV where appropriate",
+    "Access permissions and leaver processes"
+   ],
+   "benefits": [
+    "Controlled access to restricted areas",
+    "Clearer access records",
+    "Better coordination of physical security"
+   ],
+   "start": "Review entry points, access permissions, emergency egress and privacy requirements.",
+   "related": [
+    "gate-and-entrance-systems",
+    "sign-in-and-visitor-management",
+    "safeguarding-and-monitoring"
+   ],
+   "box": [
+    81.25,
+    28.91,
+    17.77,
+    14.75
+   ]
+  },
+  {
+   "num": "10",
+   "slug": "safeguarding-and-monitoring",
+   "title": "Safeguarding &amp; Monitoring",
+   "icon": "i-users",
+   "accent": "blue",
+   "pillar": "Cyber &amp; Safeguarding",
+   "one": "Support the school&rsquo;s safeguarding responsibilities with effective technical controls and clear processes.",
+   "scope": [
+    "Web filtering and content control",
+    "Device and user monitoring",
+    "Alerts and reporting",
+    "Support for statutory requirements"
+   ],
+   "help": [
+    "Web filtering and monitoring",
+    "Device and user monitoring",
+    "Alert routing and reporting",
+    "Review of technical controls and escalation procedures"
+   ],
+   "benefits": [
+    "Better visibility of concerns",
+    "Clearer escalation routes",
+    "Evidence for safeguarding reviews"
+   ],
+   "start": "Review filtering coverage, monitoring alerts, designated responsibilities and review evidence.",
+   "related": [
+    "it-governance-and-compliance",
+    "security-and-access",
+    "curriculum-and-learning-platforms"
+   ],
+   "box": [
+    81.25,
+    45.7,
+    17.77,
+    14.16
+   ]
+  },
+  {
+   "num": "11",
+   "slug": "support-and-service",
+   "title": "Support &amp; Service",
+   "icon": "i-headset",
+   "accent": "teal",
+   "pillar": "Managed Services",
+   "one": "Keep technology working with a support approach aligned to school priorities.",
+   "scope": [
+    "Dedicated helpdesk",
+    "On-site and remote support",
+    "Proactive monitoring and maintenance",
+    "User training and guidance"
+   ],
+   "help": [
+    "Helpdesk and remote support",
+    "On-site technical assistance",
+    "Proactive maintenance and monitoring",
+    "Staff guidance and service reviews"
+   ],
+   "benefits": [
+    "Less disruption",
+    "Clear routes to support",
+    "Better visibility of recurring issues"
+   ],
+   "start": "Agree support scope, escalation arrangements, service expectations and review frequency.",
+   "related": [
+    "it-audits-and-planning",
+    "mdm-and-device-management",
+    "classroom-technology"
+   ],
+   "box": [
+    80.92,
+    61.52,
+    18.23,
+    13.87
+   ]
+  },
+  {
+   "num": "12",
+   "slug": "sign-in-and-visitor-management",
+   "title": "Sign In &amp; Visitor Management",
+   "icon": "i-badge",
+   "accent": "purple",
+   "pillar": "Cyber &amp; Safeguarding",
+   "one": "Make reception processes simpler while maintaining oversight of who is on site.",
+   "scope": [
+    "Staff, visitor and contractor sign in",
+    "ID badges and visitor passes",
+    "Safeguarding and emergency reports"
+   ],
+   "help": [
+    "Staff, visitor and contractor sign-in",
+    "Visitor badges and passes",
+    "Emergency roll-call reporting",
+    "Integration and staff training"
+   ],
+   "benefits": [
+    "Consistent visitor records",
+    "More efficient reception",
+    "Support for emergency procedures"
+   ],
+   "start": "Review visitor workflows, data retention, accessibility and emergency arrangements.",
+   "related": [
+    "gate-and-entrance-systems",
+    "security-and-access",
+    "safeguarding-and-monitoring"
+   ],
+   "box": [
+    25.39,
+    76.86,
+    18.62,
+    11.33
+   ]
+  },
+  {
+   "num": "13",
+   "slug": "gate-and-entrance-systems",
+   "title": "Gate &amp; Entrance Systems",
+   "icon": "i-gate",
+   "accent": "teal",
+   "pillar": "Cyber &amp; Safeguarding",
+   "one": "Create a welcoming entrance with appropriate control over access to the school site.",
+   "scope": [
+    "Secure site access",
+    "Intercom and video entry",
+    "Integration with door access",
+    "Safe and controlled environment"
+   ],
+   "help": [
+    "Gate access and video intercoms",
+    "Remote release and entry workflows",
+    "Integration with door access",
+    "Maintenance and fault diagnosis"
+   ],
+   "benefits": [
+    "Controlled entry",
+    "Simpler reception workflows",
+    "Better oversight of access arrangements"
+   ],
+   "start": "Review gate locations, safety requirements, emergency access and existing equipment.",
+   "related": [
+    "security-and-access",
+    "sign-in-and-visitor-management",
+    "networking-and-infrastructure"
+   ],
+   "box": [
+    57.55,
+    75.98,
+    18.36,
+    12.3
+   ]
+  }
+ ],
+ "pillars": [
+  {
+   "slug": "managed-services",
+   "name": "Managed Services",
+   "accent": "teal",
+   "title": "Managed School IT Services | DCAD",
+   "desc": "Dedicated school helpdesk, remote and on-site IT support, proactive monitoring and device lifecycle management for schools and trusts.",
+   "lead": "A managed IT service built around the school calendar — answered by an engineer, not a ticket queue.",
+   "intro": "Every school we support gets a named engineer, an agreed response matrix and proactive monitoring that catches faults before lessons do. You ring a number and speak to the person who will fix it.",
+   "bullets": [
+    "Dedicated helpdesk staffed by our own engineers",
+    "Remote and on-site support, planned around the timetable",
+    "Proactive monitoring, patching and nightly backup checks",
+    "Microsoft 365 and Google Workspace administration",
+    "Device lifecycle, warranty and replacement planning",
+    "Termly service reviews with written reporting"
+   ]
+  },
+  {
+   "slug": "technical-infrastructure",
+   "name": "Technical Infrastructure",
+   "accent": "blue",
+   "title": "School Technical Infrastructure &amp; Networks | DCAD",
+   "desc": "School network design, structured cabling, Wi-Fi surveys, servers, cloud services and classroom technology installation for schools and trusts.",
+   "lead": "The cables, switches, wireless, servers and cloud services that everything else in your school depends on.",
+   "intro": "We design infrastructure that survives a full day of 900 pupils logging in — then document it properly, so the next engineer (and your next budget) knows exactly what is in place.",
+   "bullets": [
+    "Structured cabling and certified installations",
+    "Managed switches, firewalls and VLAN segregation",
+    "Wi-Fi surveys, access points and guest portals",
+    "Servers, storage and cloud migration",
+    "Interactive panels, AV and classroom devices",
+    "Network diagrams and as-built documentation"
+   ]
+  },
+  {
+   "slug": "cyber-safeguarding",
+   "name": "Cyber &amp; Safeguarding",
+   "accent": "purple",
+   "title": "School Cyber Security &amp; Safeguarding | DCAD",
+   "desc": "School cyber security, web filtering, monitoring, access control and gate systems aligned to KCSIE and DfE expectations, with evidence for governors.",
+   "lead": "Technical protection for pupils and data, documented so you can evidence it to governors and inspectors.",
+   "intro": "Safeguarding is now a technology question as much as a people question. We put the controls in place, monitor them, and produce the evidence trail that Ofsted and your safeguarding lead need.",
+   "bullets": [
+    "Web filtering and content control review",
+    "Device and user monitoring with alert routing",
+    "Identity, permissions and leaver processes",
+    "Door access, fobs and gate intercom systems",
+    "CCTV where appropriate, with privacy review",
+    "KCSIE and DfE filtering standards evidence pack"
+   ]
+  },
+  {
+   "slug": "audit-compliance",
+   "name": "Audit &amp; Compliance",
+   "accent": "amber",
+   "title": "School IT Audits, RAG Reports &amp; Governor Reporting | DCAD",
+   "desc": "Independent school IT audits with RAG-rated findings, prioritised action registers and plain-English reporting for governors and trust boards.",
+   "lead": "Complete IT audits, RAG reports and governor reporting — evidence you can put straight in front of your committee.",
+   "intro": "We audit what you have, grade every area red, amber or green, and hand you a costed plan. The same work produces your governor pack, safeguarding evidence and three-year budget.",
+   "bullets": [
+    "Independent whole-school IT audits",
+    "RAG-rated dashboard across ten domains",
+    "Prioritised action register with owners and dates",
+    "GDPR, insurance and policy review",
+    "Three-year capital and lifecycle forecast",
+    "Annual governor pack and mid-year review"
+   ]
+  }
+ ],
+ "locations": [
+  {
+   "name": "Hertfordshire",
+   "slug": "hertfordshire-school-it-support",
+   "accent": "teal",
+   "title": "School IT Support in Hertfordshire | DCAD",
+   "desc": "School IT support, cyber security and IT audits for Hertfordshire schools, academies and MATs — Bishops Stortford, Hertford, Stevenage and Hatfield.",
+   "lead": "IT support &amp; cyber security for schools across Hertfordshire.",
+   "intro": "dcad limited has supported schools, academies and trusts across Hertfordshire since 2003. From Bishops Stortford and Hertford to Stevenage, Hatfield and Welwyn Garden City, we provide hands-on IT support that keeps your school running — term time and beyond.",
+   "towns": [
+    "Bishops Stortford",
+    "Hertford",
+    "Stevenage",
+    "Hatfield",
+    "Welwyn Garden City",
+    "St Albans",
+    "Ware",
+    "Hoddesdon",
+    "Buntingford",
+    "Royston",
+    "Berkhamsted",
+    "Tring"
+   ],
+   "why": [
+    "We only work with schools — we understand safeguarding, GDPR and DfE requirements",
+    "Fast response times, because IT problems don't wait until it's convenient",
+    "Direct contact with your engineer, not a helpdesk ticket queue",
+    "Flexible support to suit school budgets and term-time pressures",
+    "Specialists in Microsoft 365, Google Workspace, cyber security and cloud services"
+   ],
+   "schools": "Spellbrook Primary, Hollybush Primary, Tenterfield Nursery and many more across the county",
+   "faq": [
+    [
+     "How quickly can you respond to a school in Hertfordshire?",
+     "Most schools are on site within a working day, and remote support is usually same-day. Contracted response times are agreed in writing at the start."
+    ],
+    [
+     "Do you work with multi-academy trusts as well as single schools?",
+     "Yes. We support standalone schools and MATs, including standardisation across academies and reporting to trust boards."
+    ],
+    [
+     "Can you audit our current IT provider's work?",
+     "Yes. Our audits are independent — we assess what is in place today, grade it RAG and give you a costed plan whether you change provider or not."
+    ]
+   ]
+  },
+  {
+   "name": "Essex",
+   "slug": "essex-school-it-support",
+   "accent": "blue",
+   "title": "School IT Support in Essex | DCAD",
+   "desc": "School IT support, Wi-Fi, safeguarding and IT audits for Essex schools and trusts — Harlow, Epping, Saffron Walden and Chelmsford.",
+   "lead": "IT support &amp; cyber security for schools across Essex.",
+   "intro": "dcad limited has delivered specialist IT support to schools across Essex and the Hertfordshire border since 2003. We cover Harlow, Epping, Saffron Walden and the surrounding areas with the kind of reliable, education-focused support this region depends on.",
+   "towns": [
+    "Harlow",
+    "Epping",
+    "Saffron Walden",
+    "Bishops Stortford",
+    "Ongar",
+    "Brentwood",
+    "Chelmsford",
+    "Braintree",
+    "Dunmow",
+    "Stansted Mountfitchet",
+    "Great Dunmow",
+    "Waltham Abbey"
+   ],
+   "why": [
+    "Education IT specialists — we understand the unique needs of schools",
+    "Local engineers covering Harlow, Epping, Saffron Walden and surrounding areas",
+    "Direct relationship with your engineer — no call centres or ticket queues",
+    "Experts in Microsoft 365, Google Workspace, cyber security and cloud infrastructure",
+    "Trusted by schools, academies and MATs across the Essex and Hertfordshire border"
+   ],
+   "schools": "Manuden Primary, Clavering Primary, Epping Forest Trust and others throughout the region",
+   "faq": [
+    [
+     "Which parts of Essex do you cover?",
+     "The whole county, with most visits around Harlow, Epping, Saffron Walden, Ongar and Brentwood. Remote support covers any Essex school immediately."
+    ],
+    [
+     "Can you help our school move to Microsoft 365 or Google Workspace?",
+     "Yes — migration, tenant configuration, identity and permissions, device enrolment and staff training are all part of the service."
+    ],
+    [
+     "Do you provide safeguarding filtering evidence for governors?",
+     "We review filtering and monitoring coverage, then produce the evidence and RAG report governors and inspectors expect."
+    ]
+   ]
+  },
+  {
+   "name": "Cambridgeshire",
+   "slug": "cambridgeshire-school-it-support",
+   "accent": "purple",
+   "title": "School IT Support in Cambridgeshire | DCAD",
+   "desc": "School IT support, cyber security and IT audits for Cambridgeshire schools and MATs — Cambridge, Peterborough, Huntingdon, Ely and Royston.",
+   "lead": "IT support &amp; cyber security for schools across Cambridgeshire.",
+   "intro": "Alongside Hertfordshire and Essex we now support schools across Cambridgeshire — from Cambridge and Ely to Peterborough, Huntingdon and Royston. Same engineers, same direct relationship, same whole-school view of technology, security and governance.",
+   "towns": [
+    "Cambridge",
+    "Peterborough",
+    "Huntingdon",
+    "Ely",
+    "Royston",
+    "Wisbech",
+    "St Ives",
+    "March",
+    "Chatteris",
+    "Newmarket",
+    "Godmanchester",
+    "Melbourn"
+   ],
+   "why": [
+    "Education-only specialists with over 50 years of combined school experience",
+    "On-site and remote support across Cambridgeshire, usually same working day",
+    "Cyber security and safeguarding built around KCSIE and DfE expectations",
+    "Independent IT audits with RAG reports for governors and trust boards",
+    "No account managers — you speak to the engineer who visits your school"
+   ],
+   "schools": "Primary, secondary and first-phase schools across south Cambridgeshire, plus trusts spanning the county border",
+   "faq": [
+    [
+     "Are you able to visit our school in Cambridge city centre?",
+     "Yes. We plan visits around your timetable and handle access, parking and safeguarding requirements in advance."
+    ],
+    [
+     "Do you support schools that span two counties?",
+     "Very often — MATs with schools in Cambridgeshire, Hertfordshire and Essex run one contract, one report format and one support route."
+    ],
+    [
+     "What does an audit cost?",
+     "Audit scope is agreed first and priced as a fixed fee, so the report and governor pack never arrive as a surprise invoice."
+    ]
+   ]
+  },
+  {
+   "name": "London",
+   "slug": "london-school-it-support",
+   "accent": "amber",
+   "title": "School IT Support in London | DCAD",
+   "desc": "School IT support, cyber security and IT audits for London schools, academies and multi-academy trusts — Enfield, Barnet, Hackney and beyond.",
+   "lead": "IT support &amp; cyber security for schools across London.",
+   "intro": "We support schools, academies and multi-academy trusts across London, with a particular strength in the boroughs bordering Hertfordshire and Essex — Enfield, Barnet, Waltham Forest and Havering — and remote-first coverage for every London borough.",
+   "towns": [
+    "Enfield",
+    "Barnet",
+    "Waltham Forest",
+    "Havering",
+    "Redbridge",
+    "Hackney",
+    "Islington",
+    "Tower Hamlets",
+    "Haringey",
+    "Barking &amp; Dagenham",
+    "Camden",
+    "Westminster"
+   ],
+   "why": [
+    "Remote-first support for any London school, with on-site visits planned around your day",
+    "Strong track record with multi-academy trusts operating across several boroughs",
+    "Filtering, monitoring and access control reviewed against KCSIE and the DfE standards",
+    "Independent audits with RAG dashboards your governors' committee can act on",
+    "One contract covering the thirteen areas of school IT — no juggling suppliers"
+   ],
+   "schools": "Academies, free schools and trusts across north and east London boroughs",
+   "faq": [
+    [
+     "Do you cover all London boroughs?",
+     "Yes. On-site work is most efficient in north and east London; everywhere else is served remotely with scheduled visits."
+    ],
+    [
+     "Can you work under our trust's framework or funding agreement?",
+     "We regularly work to trust frameworks, standardising support, reporting and security across academies."
+    ],
+    [
+     "How do you handle visitor and gate systems in a busy urban school?",
+     "We integrate gates, doors, intercoms and visitor sign-in so reception has one workflow and safeguarding has one audit trail."
+    ]
+   ]
+  }
+ ],
+ "process": [
+  [
+   "i-clip",
+   "Strategy &amp; Consultancy",
+   "Honest advice, an IT plan and a budget that fits your school."
+  ],
+  [
+   "i-wrench",
+   "Design &amp; Installation",
+   "Cabling, networks, devices and classroom tech installed properly."
+  ],
+  [
+   "i-gear",
+   "Management &amp; Maintenance",
+   "Monitoring, patching and updates before anyone notices a fault."
+  ],
+  [
+   "i-shield",
+   "Security &amp; Safeguarding",
+   "Filtering, access control and gate protection for pupils and data."
+  ],
+  [
+   "i-badge",
+   "Compliance &amp; Governance",
+   "Policies, GDPR and KCSIE evidence your governors can sign off."
+  ],
+  [
+   "i-cap",
+   "Training &amp; Adoption",
+   "Getting staff confident with the tools you have already paid for."
+  ],
+  [
+   "i-chart",
+   "Ongoing Review &amp; Improvement",
+   "Regular reporting and a roadmap that keeps moving with you."
+  ]
+ ]
+}

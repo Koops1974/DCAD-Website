@@ -1,0 +1,6 @@
+_shots/
+school-it-website/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

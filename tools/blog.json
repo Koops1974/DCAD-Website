@@ -1,0 +1,1334 @@
+[
+ {
+  "slug": "beyond-the-checklist-are-you-actually-meeting-the-dfe-s-digital-standards",
+  "title": "Beyond the Checklist: Are You Actually Meeting the DfE’s Digital Standards?",
+  "desc": "If you manage a school, academy, or multi-academy trust across Hertfordshire or Essex, your desk is likely piled high with compliance frameworks. Between managing tight budgets, staff recruitment, and safeguarding, tracking the Department for Education’s (DfE) evolving Digital and Technology Standards can easily feel like a task to pass off to an IT team and forget about.But here is the reality: \nDfE digital compliance is no longer just an IT issue. It is a leadership issue.When governors ask ab",
+  "image": "https://static.wixstatic.com/media/11062b_39b1c775d30d4beb991bc89bb624dfe7~mv2_d_6256_4175_s_4_2.jpg/v1/fill/w_2000,h_1335,al_c,q_90,usm_0.66_1.00_0.01/11062b_39b1c775d30d4beb991bc89bb624dfe7~mv2_d_6256_4175_s_4_2.jpg",
+  "date": "2026-06-18",
+  "modified": "2026-06-18",
+  "blocks": [
+   [
+    "p",
+    "If you manage a school, academy, or multi-academy trust across Hertfordshire or Essex, your desk is likely piled high with compliance frameworks. Between managing tight budgets, staff recruitment, and safeguarding, tracking the Department for Education’s (DfE) evolving Digital and Technology Standards can easily feel like a task to pass off to an IT team and forget about."
+   ],
+   [
+    "p",
+    "But here is the reality: DfE digital compliance is no longer just an IT issue. It is a leadership issue."
+   ],
+   [
+    "p",
+    "When governors ask about infrastructure resilience, or when inspectors look at how digital safety integrates into your broader safeguarding culture, simply saying \"our IT provider handles it\" is no longer enough."
+   ],
+   [
+    "p",
+    "For school leaders from Bishop's Stortford to Harlow, and Hatfield to Stevenage, let’s strip away the technical jargon and look at what these standards actually mean for your school, your budget, and your peace of mind."
+   ],
+   [
+    "h2",
+    "The Three Pillars of School Digital Compliance"
+   ],
+   [
+    "p",
+    "The DfE framework is vast, but from a leadership perspective, it boils down to three core areas that impact your daily operations:"
+   ],
+   [
+    "h3",
+    "1. High-Density Connectivity"
+   ],
+   [
+    "p",
+    "It is no longer just about having an active internet connection; it’s about classroom capacity. The standards require your wireless network to seamlessly handle high-density traffic. In practice, this means a whole classroom of thirty pupils should be able to stream video or access cloud learning tools simultaneously without the connection dropping. If your teachers in Herts and Essex are still modifying lesson plans because \"the Wi-Fi is patchy in the history block,\" your infrastructure is failing the standard."
+   ],
+   [
+    "h3",
+    "2. Guardrails, Not Just Gateways (Digital Safety)"
+   ],
+   [
+    "p",
+    "Safeguarding doesn't stop at the school gates, and it doesn't stop at a basic web filter. True compliance means active monitoring that flags concerning behavior in real-time and a filtering system that dynamically blocks harmful content without grinding the school's daily operations to a halt. Crucially, your leadership team and Designated Safeguarding Lead (DSL) must be able to evidence that they review these reports regularly to meet KCSIE statutory duties."
+   ],
+   [
+    "h3",
+    "3. Structural Resilience & Cloud Strategy"
+   ],
+   [
+    "p",
+    "The DfE strongly encourages schools to move away from legacy, on-premises servers—the kind humming away in a locked cupboard down the corridor—and transition toward cloud-managed infrastructure (like Microsoft Intune). The goal here is simple: business continuity. If a physical server fails or a school suffers a localized power outage, learning shouldn't grind to a halt."
+   ],
+   [
+    "h2",
+    "The School Leader’s 60-Second RAG Audit"
+   ],
+   [
+    "p",
+    "How does your school currently stack up against national expectations? Use this quick Traffic Light assessment to gauge your current position."
+   ],
+   [
+    "p",
+    "Status"
+   ],
+   [
+    "p",
+    "What it looks like in practice"
+   ],
+   [
+    "p",
+    "Immediate Action Needed"
+   ],
+   [
+    "p",
+    "● RED"
+   ],
+   [
+    "p",
+    "Your IT is purely reactive. Hardware is only replaced when it breaks. You haven't reviewed your filtering policies in over a year, and you rely on an aging physical server with manual backups."
+   ],
+   [
+    "p",
+    "Critical: Your school is exposed to significant operational and compliance risks. A formal infrastructure and safeguarding audit is required immediately."
+   ],
+   [
+    "p",
+    "● AMBER"
+   ],
+   [
+    "p",
+    "Your systems generally work, but documentation is sparse. You have a web filter, but reports aren't regularly reviewed by the Safeguarding Lead. Hardware is aging, and there is no clear plan to transition to the cloud."
+   ],
+   [
+    "p",
+    "High Priority: You are relying on good luck. You need to bridge the gap between your technical setup and your leadership team's oversight before your next inspection."
+   ],
+   [
+    "p",
+    "● GREEN"
+   ],
+   [
+    "p",
+    "You operate a cloud-first infrastructure. Your network handles peak classroom demands effortlessly. Your filtering logs are reviewed weekly, and you have a documented, rolling 3-to-5-year IT replacement strategy."
+   ],
+   [
+    "p",
+    "Maintain: You are fully compliant. Your focus should be on staying aligned with future DfE updates and running routine staff cyber-awareness training."
+   ],
+   [
+    "h2",
+    "Compliance Support for Herts & Essex Schools"
+   ],
+   [
+    "p",
+    "Achieving a \"Green\" status doesn't require you to become an IT expert overnight. It simply requires a strategic partner who understands the unique operational and financial boundaries of modern schools."
+   ],
+   [
+    "p",
+    "At DCAD, we specialize in helping schools across Hertfordshire and Essex translate dense government guidelines into clear, actionable, and budget-friendly roadmaps. Because we focus exclusively on education IT, we don't just fix computers; we ensure your infrastructure actively protects your pupils and supports your teaching staff without unexpected budget shocks."
+   ],
+   [
+    "p",
+    "Are you unsure where your school sits on the RAG scale? Let’s find out together. Contact our local team today to arrange a straightforward, jargon-free Digital Health Check for your school"
+   ]
+  ]
+ },
+ {
+  "slug": "beyond-the-firewall-cyber-security-gaps-uk-schools-miss",
+  "title": "Beyond the Firewall: Cyber Security Gaps UK Schools Miss",
+  "desc": "When you think about securing your organisation’s digital network, it is easy to assume you are safe if you have a strong firewall and up-to-date antivirus software. You’ve locked the front door, so the building is secure. Unfortunately, modern cyber threats rarely try to kick the front door down anymore. Instead, they look for open windows, weak latches, or someone on the inside accidentally letting them in.For schools across Hertfordshire and Essex maintaining strong cyber hygiene is no longer",
+  "image": "https://static.wixstatic.com/media/73c818d494564f33883b5a2ffa08fb46.jpg/v1/fill/w_1920,h_1078,al_c,q_90/73c818d494564f33883b5a2ffa08fb46.jpg",
+  "date": "2026-06-16",
+  "modified": "2026-06-16",
+  "blocks": [
+   [
+    "p",
+    "When you think about securing your organisation’s digital network, it is easy to assume you are safe if you have a strong firewall and up-to-date antivirus software. You’ve locked the front door, so the building is secure."
+   ],
+   [
+    "p",
+    "Unfortunately, modern cyber threats rarely try to kick the front door down anymore. Instead, they look for open windows, weak latches, or someone on the inside accidentally letting them in."
+   ],
+   [
+    "p",
+    "For schools across Hertfordshire and Essex maintaining strong cyber hygiene is no longer just a \"good idea.\" Between strict Department for Education (DfE) standards and the rise of automated phishing attacks targeting smaller organisations, leaving gaps in your defense can cause major disruptions."
+   ],
+   [
+    "p",
+    "Here are five of the most common, easily missed cybersecurity gaps we see in the wild, and exactly how you can close them."
+   ],
+   [
+    "h2",
+    "1. The \"Bring Your Own Device\" (BYOD)"
+   ],
+   [
+    "p",
+    "It is incredibly common for teachers to grade papers or check emails on their personal devices at home or check work chats on their personal phones."
+   ],
+   [
+    "p",
+    "The Risk: While convenient, personal devices rarely have the same level of security as a managed work computer. If a staff member’s personal phone gets infected with malware via a malicious app or link, that malware can easily leap onto your organisation’s network the moment they log into their school or work email."
+   ],
+   [
+    "p",
+    "The Simple Fix: Implement a clear BYOD policy. Use Mobile Device Management (MDM) software to create a secure, isolated \"work container\" on personal devices. This keeps your data safe without monitoring the employee's personal life."
+   ],
+   [
+    "h2",
+    "MFA is Turned On... But Only for Some People"
+   ],
+   [
+    "p",
+    "Most organisations have adopted Multi-Factor Authentication (MFA)—the system that texts you a code or asks for an app approval when you log in. However, many schools and businesses only enforce it for senior leadership or the finance team."
+   ],
+   [
+    "p",
+    "The Risk: Cybercriminals do not just target the headteacher. They look for the easiest entry point. An unmanaged email account belonging to a temporary staff member, a supply teacher, or a junior employee can be used to send incredibly convincing internal phishing emails to the finance team."
+   ],
+   [
+    "p",
+    "The Simple Fix: MFA must be an all-or-nothing rule. Every single email account associated with your school or business domain needs to require MFA to log in."
+   ],
+   [
+    "h2",
+    "3. Admin Privileges"
+   ],
+   [
+    "p",
+    "When someone has \"Administrator\" privileges on a computer, they have the power to download software, change settings, and bypass security warnings. Over time, staff roles change, but their digital permissions often stay the same."
+   ],
+   [
+    "p",
+    "The Risk: If a teacher or office worker with admin rights accidentally clicks on a malicious link, any virus attached to that link instantly inherits their admin rights. It can install itself deeply into your network without triggering a warning block."
+   ],
+   [
+    "p",
+    "The Simple Fix: Adopt the \"Principle of Least Privilege.\" Staff should only have the digital permissions absolutely necessary to do their day-to-day job. If they need to install a new educational tool or software program, your IT support team should handle it securely."
+   ],
+   [
+    "h2",
+    "4. Keeping Legacy Systems on Life Support"
+   ],
+   [
+    "p",
+    "Whether it’s an old server tucked away in a school cupboard or an ancient desktop PC in the back of a business warehouse running a single piece of older software, legacy systems are a goldmine for hackers."
+   ],
+   [
+    "p",
+    "The Risk: When software or hardware becomes too old, the manufacturers stop releasing security updates for it. These unprotected systems act as an open back door into your wider, modern network."
+   ],
+   [
+    "p",
+    "The Simple Fix: Run an annual device audit. If a system is too old to receive security patches, it either needs to be replaced or completely disconnected from the main internet-facing network."
+   ],
+   [
+    "h2",
+    "5. The \"Set It and Forget It\" Backup Strategy"
+   ],
+   [
+    "p",
+    "When was the last time those backups were actually tested?"
+   ],
+   [
+    "p",
+    "The Risk: Ransomware attacks specifically look for your backup files and try to encrypt or delete them first so you are forced to pay. If your backups are constantly plugged into your live network, or if the data being saved is corrupted, your safety net is completely gone when a disaster hits."
+   ],
+   [
+    "p",
+    "The Simple Fix: Follow the 3-2-1 backup rule. Keep 3 copies of your data, on 2 different types of media (like a local server and the cloud), with 1 copy stored completely offline and disconnected from your main network. Most importantly, have your IT partner run a test restoration twice a year to ensure the data actually works."
+   ],
+   [
+    "h2",
+    "Proactive Security Doesn’t Have to Be Complicated"
+   ],
+   [
+    "p",
+    "Closing these gaps isn't about spending thousands of pounds on complex new software; it is about putting simple, smart habits in place."
+   ],
+   [
+    "p",
+    "If you are a headteacher trying to navigate changing compliance rules, we can help take the guesswork out of your tech."
+   ],
+   [
+    "blockquote",
+    "Need a hand checking your network’s health? Contact the DCAD team today for a straightforward, jargon-free IT security review for your school or business in Hertfordshire and Essex"
+   ]
+  ]
+ },
+ {
+  "slug": "dfe-filtering-monitoring-standards-schools",
+  "title": "DfE Filtering & Monitoring Standards: What Every School Needs to Know",
+  "desc": "Safeguarding, DfE Standards, Filtering, Monitoring, KCSIE, School IT Support",
+  "image": "https://static.wixstatic.com/media/83ead9_36cc266f9cde46248f2886f06017eb7b~mv2.jpg/v1/fill/w_1024,h_576,al_c,q_85/83ead9_36cc266f9cde46248f2886f06017eb7b~mv2.jpg",
+  "date": "2026-06-09",
+  "modified": "2026-06-18",
+  "blocks": [
+   [
+    "p",
+    "Updated: Jun 18"
+   ],
+   [
+    "h3",
+    "Does Your School Meet the Updated DfE Filtering & Monitoring Standards?"
+   ],
+   [
+    "p",
+    "Ask most headteachers whether their school has filtering and monitoring in place and the answer will be yes. Ask whether that filtering and monitoring meets the DfE's current standards and the answer becomes much less certain."
+   ],
+   [
+    "p",
+    "Filtering and monitoring is one of the most misunderstood areas of school IT. Many schools have systems in place that were set up years ago, never properly reviewed and quietly drifting further from compliance with every passing term. Meanwhile the DfE has updated its standards twice in the last two years — most recently in October 2024 — and the expectations on schools continue to rise."
+   ],
+   [
+    "p",
+    "This post explains what the current standards require, what's changed and what your school needs to do to be confident it's meeting its obligations."
+   ],
+   [
+    "h3",
+    "What Are the DfE Filtering & Monitoring Standards?"
+   ],
+   [
+    "p",
+    "The DfE's filtering and monitoring standards sit within its broader digital and technology standards framework for schools and colleges. They are directly linked to the statutory safeguarding guidance in Keeping Children Safe in Education (KCSIE), which means compliance is not optional — it is a legal requirement."
+   ],
+   [
+    "p",
+    "At their core, the standards require schools to have two things properly in place:"
+   ],
+   [
+    "p",
+    "Appropriate filtering — systems that prevent pupils and staff from accessing harmful, inappropriate or illegal content online, without blocking legitimate educational content unnecessarily."
+   ],
+   [
+    "p",
+    "Appropriate monitoring — systems that identify and flag concerning online activity so that safeguarding leads can respond to potential risks involving pupils."
+   ],
+   [
+    "p",
+    "The key word in both cases is appropriate. The DfE does not mandate a specific product or provider. What it does mandate is that whatever systems your school has in place actually work as intended — and that your leadership team can demonstrate that they do."
+   ],
+   [
+    "h3",
+    "What Changed in October 2024"
+   ],
+   [
+    "p",
+    "The DfE updated its filtering and monitoring standards in October 2024, introducing changes designed to address evolving digital risks and strengthen safeguarding measures."
+   ],
+   [
+    "p",
+    "Governing body responsibility is now explicit The updated standards place a stronger emphasis on the governing body's responsibility to ensure their school has appropriate filtering and monitoring systems in place. This means governors can no longer treat filtering and monitoring as purely an IT matter — it is now explicitly a governance responsibility that should be on the agenda at board level. NSPCC Learning"
+   ],
+   [
+    "p",
+    "Real-time scanning is now required Schools are expected to ensure their filtering solution is capable of detecting and blocking harmful content in real time. This helps minimise the likelihood of students accessing inappropriate or unsafe online content."
+   ],
+   [
+    "p",
+    "Safe search must be enabled by default Safe search must now be enabled by default on any search engines used across school devices and networks — including on devices used by staff as well as pupils. NSPCC Learning"
+   ],
+   [
+    "p",
+    "Student risk profiles must be considered The updated standards include a more comprehensive assessment of what to consider in student risk profiles. Schools need to think about which pupils may be at greater risk online and ensure their monitoring approach reflects that — not just apply a blanket one-size-fits-all approach. NSPCC Learning"
+   ],
+   [
+    "p",
+    "Clearer roles across the organisation Schools should have clearly defined roles and responsibilities for filtering and monitoring. Senior leaders should oversee the operation of these systems, approve content filtering decisions, and ensure relevant staff training is in place. Effective collaboration between IT staff and safeguarding leads is essential to address both technical and safeguarding risks."
+   ],
+   [
+    "h3",
+    "The Four Core Requirements Every School Must Meet"
+   ],
+   [
+    "p",
+    "Regardless of size or setting, every school must be able to demonstrate it meets these four requirements:"
+   ],
+   [
+    "p",
+    "1. Identify who is responsible A named member of the senior leadership team must take overall responsibility for filtering and monitoring. Your Designated Safeguarding Lead (DSL) should be involved in reviewing what monitoring flags and how concerns are escalated."
+   ],
+   [
+    "p",
+    "2. Have filtering that blocks harmful content without blocking learning Your filtering system must block illegal content, content that is harmful to children, and other inappropriate material — while not unreasonably restricting legitimate teaching and learning resources. Getting this balance right requires ongoing review, not a set-and-forget approach."
+   ],
+   [
+    "p",
+    "3. Have monitoring that actually works Monitoring tools generate alerts. But alerts are only useful if someone is reviewing them. Schools must have a clear process for who receives monitoring alerts, how quickly they act on them and how concerns are escalated to the DSL. The technology alone is not enough."
+   ],
+   [
+    "p",
+    "4. Review your systems at least annually Schools must ensure that filtering and monitoring systems are reviewed at least annually. Current standards expect formal, documented reviews to take place alongside enhanced monitoring processes, ensuring ongoing compliance with online safety requirements. A lack of evidence of a recent review indicates that this requirement may not be being met."
+   ],
+   [
+    "h3",
+    "Why Many Schools Are Still Falling Short"
+   ],
+   [
+    "p",
+    "The most common reasons schools fail to meet the filtering and monitoring standards are not technical — they are organisational."
+   ],
+   [
+    "p",
+    "The system was set up once and never revisited. Technology changes, the DfE standards change, and the risks children face online change. A filtering system configured in 2019 is almost certainly not meeting the 2024 standards without review and update."
+   ],
+   [
+    "p",
+    "Monitoring alerts are going nowhere. Many schools have monitoring tools in place that generate alerts nobody is reading. The DfE is clear that monitoring is only appropriate if someone is actually acting on what it finds."
+   ],
+   [
+    "p",
+    "Governors don't know what's in place. Under the updated standards, governors must be able to confirm that appropriate systems exist. If your IT provider has never briefed your governing body on filtering and monitoring, that's a gap."
+   ],
+   [
+    "p",
+    "The DSL and IT provider aren't talking to each other. Filtering and monitoring sits at the intersection of safeguarding and technology. It only works well when the people responsible for both are aligned. In many schools they operate in entirely separate silos."
+   ],
+   [
+    "h3",
+    "What DCAD Does for Schools in Hertfordshire & Essex"
+   ],
+   [
+    "p",
+    "At DCAD we configure, manage and review filtering and monitoring for schools across Hertfordshire and Essex as part of our managed IT service. In practice that means:"
+   ],
+   [
+    "p",
+    "Reviewing your current filtering and monitoring setup against the October 2024 DfE standards"
+   ],
+   [
+    "p",
+    "Identifying any gaps and recommending the right solutions for your school's size and budget"
+   ],
+   [
+    "p",
+    "Configuring filtering systems to block harmful content without disrupting teaching"
+   ],
+   [
+    "p",
+    "Ensuring monitoring alerts reach the right people and that there is a clear process for acting on them"
+   ],
+   [
+    "p",
+    "Briefing your DSL and, where required, your governing body on what is in place and how it works"
+   ],
+   [
+    "p",
+    "Reviewing systems annually to keep pace with DfE updates and changing online risks"
+   ],
+   [
+    "p",
+    "We work with nurseries, primaries, secondaries, academies and multi-academy trusts — and we understand that the right approach for a 100-pupil primary is very different from a MAT managing multiple sites."
+   ],
+   [
+    "h3",
+    "Not Sure If Your School Is Compliant?"
+   ],
+   [
+    "p",
+    "If you're not confident your current filtering and monitoring meets the October 2024 DfE standards, the honest answer is that it probably needs reviewing. Most schools we speak to have something in place — but something in place and something that meets the current standards are two very different things."
+   ],
+   [
+    "p",
+    "DCAD offers a free, no-obligation IT audit for schools across Hertfordshire and Essex. We'll review your filtering and monitoring setup against the current DfE requirements and give you a clear, jargon-free picture of where you stand — and what, if anything, needs to change."
+   ],
+   [
+    "p",
+    "No sales pressure. No jargon. Just honest advice from people who know schools."
+   ],
+   [
+    "p",
+    "Call us: 03300 553 993 | Email: info@dcad.co.uk"
+   ],
+   [
+    "p",
+    "DCAD Ltd — Specialist School IT Support, Cyber Security & Microsoft 365 for Schools Across Hertfordshire & Essex. Supporting education since 2003."
+   ]
+  ]
+ },
+ {
+  "slug": "how-to-pass-the-dfe-cyber-security-standards-a-practical-guide-for-herts-essex-school-leaders",
+  "title": "How to Pass the DfE Cyber Security Standards: A Practical Guide for Herts & Essex School Leaders",
+  "desc": "If you run operations or leadership for a school, academy, or multi-academy trust (MAT) in Hertfordshire or Essex, your to-do list is already overflowing. But recently, a new priority has landed squarely on the desks of school leadership: The Department for Education (DfE) Digital and Technology Standards.With national data from public sector networks like GovNet highlighting an overwhelming number of annual cyber incidents across UK primary and secondary schools, the DfE is moving away from tre",
+  "image": "",
+  "date": "2026-06-16",
+  "modified": "2026-06-16",
+  "blocks": [
+   [
+    "p",
+    "If you run operations or leadership for a school, academy, or multi-academy trust (MAT) in Hertfordshire or Essex, your to-do list is already overflowing. But recently, a new priority has landed squarely on the desks of school leadership: The Department for Education (DfE) Digital and Technology Standards."
+   ],
+   [
+    "p",
+    "With national data from public sector networks like GovNet highlighting an overwhelming number of annual cyber incidents across UK primary and secondary schools, the DfE is moving away from treating cybersecurity as an optional IT task. Instead, it is a core digital standard that school leaders are expected to actively manage, assess, and meet."
+   ],
+   [
+    "p",
+    "Navigating the DfE's technical expectations can feel like reading a foreign language. To make life easier, we have broken down the core pillars of the DfE cyber security checklist into plain English—along with the exact steps you need to take to pass."
+   ],
+   [
+    "h2",
+    "Pillar 1: Protecting Accounts with Multi-Factor Authentication (MFA)"
+   ],
+   [
+    "p",
+    "What the DfE wants: All accounts that have access to personal, sensitive operational, or financial data must be protected by Multi-Factor Authentication (MFA)."
+   ],
+   [
+    "p",
+    "What this means in plain English: A standard password is no longer enough to protect student records, staff details, or school banking. Anyone accessing these systems must provide two forms of identification—such as their password plus a temporary code sent to an authenticator app or a physical security key."
+   ],
+   [
+    "p",
+    "Your Action Plan: Ensure MFA is strictly enforced for all teachers, administrators, governors, and third-party contractors accessing cloud networks like Microsoft 365 or Google Workspace."
+   ],
+   [
+    "h2",
+    "Pillar 2: Deploying Proper Firewalls and Anti-Malware"
+   ],
+   [
+    "p",
+    "What the DfE wants: All devices across every school network must be shielded by a correctly configured boundary firewall, and all network devices must run centrally managed anti-malware software."
+   ],
+   [
+    "p",
+    "What this means in plain English: You need a digital \"security guard\" at the entrance of your network to block unauthenticated access, alongside active software on laptops, desktops, and tablets to catch malicious files or ransomware before they lock up your systems."
+   ],
+   [
+    "p",
+    "Your Action Plan: Ask your IT support team when your boundary firewall firmware was last updated and verified. Consumer-grade, free antivirus software will not pass this standard; it must be centrally managed so threats are flagged instantly across the whole school campus."
+   ],
+   [
+    "h2",
+    "Pillar 3: Implementing the 3-2-1 Data Backup Rule"
+   ],
+   [
+    "p",
+    "What the DfE wants: Schools must maintain a robust backup and recovery strategy to ensure continuity during an outage or ransomware attack. The DfE heavily champions the National Cyber Security Centre (NCSC) 3-2-1 backup rule."
+   ],
+   [
+    "p",
+    "What this means in plain English: If your school is hit by an attack, hackers will deliberately try to delete your local backups first. To survive, you must have:"
+   ],
+   [
+    "p",
+    "3 separate copies of your important data."
+   ],
+   [
+    "p",
+    "Stored on 2 different types of media (e.g., a physical local server and cloud storage)."
+   ],
+   [
+    "p",
+    "With 1 copy kept entirely off-site or securely isolated in the cloud."
+   ],
+   [
+    "p",
+    "Your Action Plan: Don't just assume your backups are running. Your IT team should be performing regular restoration tests to prove that if your school network went dark tomorrow, you could be back up and running within hours."
+   ],
+   [
+    "h2",
+    "Pillar 4: Strict Account Management (Joiners & Leavers)"
+   ],
+   [
+    "p",
+    "What the DfE wants: User accounts and access privileges must be strictly controlled, with unused or legacy accounts disabled or deleted immediately."
+   ],
+   [
+    "p",
+    "What this means in plain English: Forgotten accounts belonging to staff members or supply teachers who left terms ago are prime targets for hackers. If a hacker cracks an old administrator account, they gain \"full domain admin\" privileges to your entire network."
+   ],
+   [
+    "p",
+    "Your Action Plan: Ensure your school Business Professionals or HR team have a synchronized protocol with your IT desk. The moment a member of staff leaves, their network access must be terminated immediately."
+   ],
+   [
+    "h2",
+    "Pillar 5: Timely Software Patching and Updates"
+   ],
+   [
+    "p",
+    "What the DfE wants: All software and operating systems must be actively licensed, supported, and patched within 14 days of a critical vulnerability being announced."
+   ],
+   [
+    "p",
+    "What this means in plain English: Hackers look for unpatched software flaws to break into systems automatically. If you are running obsolete operating systems, you are exposed. For instance, Microsoft's support window for Windows 10 is rapidly closing, making a coordinated transition plan essential for hardware compliance."
+   ],
+   [
+    "p",
+    "Your Action Plan: Run an immediate audit of your school's estate to ensure no out-of-support operating systems are handling sensitive data, and confirm a strict, automated patching cycle is in place."
+   ],
+   [
+    "h2",
+    "Cybersecurity is Now a Leadership Responsibility"
+   ],
+   [
+    "p",
+    "The DfE's standards make one thing completely clear: cybersecurity is a governance and leadership priority, not just an IT department task. School governors and senior leadership teams are now required to understand their risk profile, maintain accurate asset registers, and have a clear Cyber Response Plan baked into their business continuity strategy."
+   ],
+   [
+    "p",
+    "Trying to audit your own network topology while juggling the day-to-day chaos of managing an educational facility is a massive ask. You shouldn't have to be a technical expert to ensure your pupils and staff are safe."
+   ],
+   [
+    "h3",
+    "Let Us Do the Heavy Lifting"
+   ],
+   [
+    "p",
+    "At DCAD Limited, we specialize in providing jargon-free, comprehensive IT audits and strategic infrastructure design for schools and academy trusts across Hertfordshire and Essex."
+   ],
+   [
+    "p",
+    "We can look under the hood of your network, map out exactly where you stand against the DfE core digital standards, and give you a plain-English roadmap to compliance."
+   ],
+   [
+    "p",
+    "Want total peace of mind before your next review? Speak directly to Darren or Martin on 03300 553 993 or email us at info@dcad.co.uk to book a comprehensive School IT Infrastructure Review"
+   ]
+  ]
+ },
+ {
+  "slug": "kcsie-school-it-audit-hertfordshire-essex",
+  "title": "What to Expect from a KCSIE-Compliant School IT Audit",
+  "desc": "Is your school network fully KCSIE compliant? Discover what to expect from a school IT audit and how to meet DfE standards in Herts & Essex.”",
+  "image": "https://static.wixstatic.com/media/11062b_df88b7d9316f4fb1a4c1a738773efe80~mv2.jpg/v1/fill/w_2000,h_1125,al_c,q_90,usm_0.66_1.00_0.01/11062b_df88b7d9316f4fb1a4c1a738773efe80~mv2.jpg",
+  "date": "2026-06-24",
+  "modified": "2026-06-24",
+  "blocks": [
+   [
+    "p",
+    "For School Business Managers (SBMs) and Headteachers across Hertfordshire and Essex, reviewing school infrastructure is no longer just about checking whether the Wi-Fi reaches the mobile classrooms or if the interactive screens need replacing."
+   ],
+   [
+    "p",
+    "Under the Keeping Children Safe in Education (KCSIE) statutory guidance and the Department for Education's (DfE) Digital and Technology Standards, technical infrastructure is a core pillar of your safeguarding strategy."
+   ],
+   [
+    "p",
+    "When Ofsted knocks on the door, inspectors will not just ask if you have web filtering. They will want to see documented evidence that your Senior Leadership Team (SLT) and Governors actively understand, track, and regularly review those systems."
+   ],
+   [
+    "p",
+    "An independent school IT audit provides exactly that peace of mind. But what should school leaders actually expect from the process? Here is a breakdown of what a thorough, KCSIE-aligned review evaluates."
+   ],
+   [
+    "h2",
+    "1. Evaluation of Filtering and Monitoring Systems"
+   ],
+   [
+    "p",
+    "KCSIE draws a very sharp line between filtering (preventing access to harmful content) and monitoring (observing and reporting behavior to spot early safeguarding risks). A proper audit reviews how these dual systems are set up and maintained."
+   ],
+   [
+    "p",
+    "System Verifications: The audit verifies that appropriate blocks (such as the Internet Watch Foundation list and the Counter-Terrorism Internet Referral Unit list) are fully integrated into the school's central filtering system."
+   ],
+   [
+    "p",
+    "Mobile & App Configuration: With more primary and secondary schools in Herts and Essex adopting tablets and 1:1 learning devices, filtering must extend past standard web browsers. An audit reviews whether policies are correctly pushed to devices via Mobile Device Management (MDM) tools like Microsoft Intune, ensuring they stay active inside apps and when devices leave the school gates."
+   ],
+   [
+    "p",
+    "Failover Review: A common point of oversight in schools is the backup internet line. If your primary connection drops and your school switches to a secondary line, the audit reviews whether your filtering configurations are mirrored across both connections."
+   ],
+   [
+    "h2",
+    "2. Reviewing Accountability and Individual Attribution"
+   ],
+   [
+    "p",
+    "A compliant network must ensure that user activity can never be completely anonymous. If a safeguarding alert is triggered, the school needs to be able to identify who was behind the screen."
+   ],
+   [
+    "p",
+    "An IT audit evaluates your identity management setup, focusing on:"
+   ],
+   [
+    "p",
+    "User Identity Mapping: Ensuring generic, unmonitored classroom logins (e.g., \"Year3Guest\") are phased out in favor of individual, trackable accounts."
+   ],
+   [
+    "p",
+    "Granular Age Policies: Confirming that filtering profiles are appropriately differentiated by age group. Sixth-formers in an Essex academy trust require different research boundaries than Key Stage 1 pupils in a Hertfordshire village primary school."
+   ],
+   [
+    "p",
+    "Encrypted Traffic Configurations: Checking whether your filtering systems are technically configured to safely decrypt and inspect HTTPS web traffic—this ensures concerning search phrases or AI-generated prompts are flagged without compromising basic user privacy."
+   ],
+   [
+    "h2",
+    "3. Assessing the Guardrails Around Generative AI"
+   ],
+   [
+    "p",
+    "Reflecting the rapidly evolving digital landscape, comprehensive IT reviews now look closely at how schools manage artificial intelligence."
+   ],
+   [
+    "p",
+    "An audit looks at whether your network configurations successfully restrict unapproved, high-risk AI platforms, while ensuring that interactions on approved educational AI tools are logged. This gives the Designated Safeguarding Lead (DSL) the clarity they need to update the school's online safety policy confidently."
+   ],
+   [
+    "h2",
+    "4. Assessing Reporting Delivery and Staff Capacity"
+   ],
+   [
+    "p",
+    "A great technical monitoring system is useless if it dumps thousands of lines of unreadable system logs into your DSL’s inbox every morning."
+   ],
+   [
+    "p",
+    "An audit evaluates the delivery mechanism of this data. Safeguarding alerts should be delivered to the DSL in clear, plain-English formats, categorizing risks by priority so that staff can act instantly on urgent indicators like self-harm or radicalization."
+   ],
+   [
+    "blockquote",
+    "The Governance Factor: KCSIE specifies that Governors and the SLT must have clear oversight of IT systems. A key deliverable of a professional IT audit is a non-technical, RAG-rated (Red, Amber, Green) report that can be presented straight to the governing body to provide documented assurance that standards are being met."
+   ],
+   [
+    "h2",
+    "The Typical Stages of a School IT Review"
+   ],
+   [
+    "p",
+    "A successful school IT audit is designed to be a collaborative health check that empowers your existing team or provider. In the education sector, the review typically moves through four main stages:"
+   ],
+   [
+    "p",
+    "1.Information Gathering: Phase 1."
+   ],
+   [
+    "p",
+    "Reviewing current asset registries, existing network topologies, and your school's documented IT policies alongside the SBM and DSL."
+   ],
+   [
+    "p",
+    "2.Configuration Review: Phase 2."
+   ],
+   [
+    "p",
+    "An in-depth analysis of user access controls, system settings, firewall rules, and MDM profiles to ensure they align with DfE recommendations."
+   ],
+   [
+    "p",
+    "3.Reporting Alignment: Phase 3."
+   ],
+   [
+    "p",
+    "Evaluating how your current monitoring platform alerts your safeguarding team, checking for alert clarity, routing speeds, and data compliance."
+   ],
+   [
+    "p",
+    "4.Strategic Reporting: Phase 4."
+   ],
+   [
+    "p",
+    "Delivery of a clear, jargon-free executive summary tailored for governors, highlighting any configuration gaps and mapping out a clear path to compliance."
+   ],
+   [
+    "h2",
+    "Keeping Your School Safe and Compliant"
+   ],
+   [
+    "p",
+    "Balancing changing statutory frameworks against tight school budgets is one of the toughest challenges facing modern school leaders. Independent IT audits serve as an objective health check—ensuring your school avoids costly technical blind spots while keeping your digital environment completely secure for pupils and staff alike."
+   ],
+   [
+    "p",
+    "At dcad, we help schools navigate complex digital environments with reliable, education-focused IT support and strategic infrastructure consulting across Hertfordshire and Essex."
+   ]
+  ]
+ },
+ {
+  "slug": "microsoft-intune-for-schools",
+  "title": "Microsoft Intune for Schools: Device Management Made Simple",
+  "desc": "Managing school devices across staff and pupils doesn't have to be a headache. Discover how Microsoft Intune helps UK schools take control — with real results from Tenterfield Nursery School.",
+  "image": "https://static.wixstatic.com/media/83ead9_5c7f43bc108c4930a8b45bac8ad31a81~mv2.png/v1/fill/w_900,h_350,al_c,q_85/83ead9_5c7f43bc108c4930a8b45bac8ad31a81~mv2.png",
+  "date": "2026-05-20",
+  "modified": "2026-05-20",
+  "blocks": [
+   [
+    "h3",
+    "Managing School Devices Is Harder Than It Looks"
+   ],
+   [
+    "p",
+    "If you've ever tried to push a software update to 80 laptops before the school day starts, you'll know the challenge. School IT environments are uniquely demanding — dozens, sometimes hundreds, of devices shared across pupils, teachers and support staff, each needing the right apps, the right restrictions and the right level of security."
+   ],
+   [
+    "p",
+    "Without a proper system in place, IT management in schools typically looks something like this:"
+   ],
+   [
+    "p",
+    "A member of staff manually updating devices one by one"
+   ],
+   [
+    "p",
+    "No visibility over which devices are compliant with school policy"
+   ],
+   [
+    "p",
+    "Pupils able to access settings, apps or content they shouldn't"
+   ],
+   [
+    "p",
+    "No way to remotely wipe a lost or stolen device"
+   ],
+   [
+    "p",
+    "Different setups on different machines — and no reliable way to standardise"
+   ],
+   [
+    "p",
+    "It's time-consuming, inconsistent and — from a safeguarding and data protection standpoint — a real risk. This is where Microsoft Intune comes in."
+   ],
+   [
+    "h3",
+    "What Is Microsoft Intune?"
+   ],
+   [
+    "p",
+    "Microsoft Intune is a cloud-based Mobile Device Management (MDM) and Mobile Application Management (MAM) platform. In plain English: it gives your school a central control panel for every device — Windows laptops, iPads, Android tablets, even teacher smartphones — all managed remotely from one place."
+   ],
+   [
+    "p",
+    "With Intune, your school can:"
+   ],
+   [
+    "p",
+    "Deploy apps automatically — push Microsoft 365 apps, safeguarding tools or any approved software to devices without touching each one individually."
+   ],
+   [
+    "p",
+    "Enforce security policies — require strong passwords, enable encryption, block USB drives, restrict access to inappropriate settings or websites."
+   ],
+   [
+    "p",
+    "Separate school data from personal data — particularly useful on shared devices or bring-your-own-device (BYOD) setups."
+   ],
+   [
+    "p",
+    "Remote wipe lost or stolen devices — if a laptop goes missing, your data doesn't have to go with it."
+   ],
+   [
+    "p",
+    "Ensure compliance — get a live view of which devices meet your school's IT policy, and automatically flag or restrict those that don't."
+   ],
+   [
+    "p",
+    "Integrate with Microsoft 365 — Intune works natively with Teams, SharePoint, OneDrive and Azure Active Directory, making it a natural fit for schools already using Microsoft 365 for Education."
+   ],
+   [
+    "p",
+    "For UK schools following the Cyber Essentials framework or the DfE's digital and technology standards, Intune directly supports many of the core requirements around access control, patch management and device security."
+   ],
+   [
+    "h3",
+    "Case Study: Tenterfield Nursery School"
+   ],
+   [
+    "p",
+    "Tenterfield Nursery School is a small but busy nursery setting that came to DCAD with a familiar problem: a growing number of devices, no consistent setup, and staff spending too much time troubleshooting rather than teaching."
+   ],
+   [
+    "p",
+    "Working with DCAD, Tenterfield moved to a fully managed Intune environment as part of their Microsoft 365 setup. The results were immediate:"
+   ],
+   [
+    "p",
+    "All devices configured consistently from a single policy — no more \"this laptop works differently to that one\""
+   ],
+   [
+    "p",
+    "Apps deployed remotely in minutes, not hours"
+   ],
+   [
+    "p",
+    "Safeguarding filters and restrictions applied automatically to every device"
+   ],
+   [
+    "p",
+    "Staff freed from day-to-day IT admin, able to focus on what matters"
+   ],
+   [
+    "p",
+    "For a small nursery with limited IT budget and no dedicated in-house IT staff, having DCAD manage Intune on their behalf meant they got enterprise-level device management without enterprise-level complexity or cost."
+   ],
+   [
+    "h3",
+    "Microsoft Intune vs Other MDM Solutions for Schools"
+   ],
+   [
+    "p",
+    "Schools sometimes ask us how Intune compares to alternatives. Here's an honest overview:"
+   ],
+   [
+    "p",
+    "Microsoft Intune"
+   ],
+   [
+    "p",
+    "Google MDM (via Admin Console)"
+   ],
+   [
+    "p",
+    "Jamf (Apple-focused)"
+   ],
+   [
+    "p",
+    "Best for"
+   ],
+   [
+    "p",
+    "Windows + mixed device environments"
+   ],
+   [
+    "p",
+    "Chromebook-heavy schools"
+   ],
+   [
+    "p",
+    "iPad/Mac-heavy schools"
+   ],
+   [
+    "p",
+    "Integration"
+   ],
+   [
+    "p",
+    "Native Microsoft 365"
+   ],
+   [
+    "p",
+    "Native Google Workspace"
+   ],
+   [
+    "p",
+    "Strong Apple integration"
+   ],
+   [
+    "p",
+    "UK school licensing"
+   ],
+   [
+    "p",
+    "Included in Microsoft 365 A3/A5"
+   ],
+   [
+    "p",
+    "Included in Google Workspace for Edu"
+   ],
+   [
+    "p",
+    "Separate licensing cost"
+   ],
+   [
+    "p",
+    "Ease of management"
+   ],
+   [
+    "p",
+    "Excellent via Intune Admin Centre"
+   ],
+   [
+    "p",
+    "Good"
+   ],
+   [
+    "p",
+    "Good but complex"
+   ],
+   [
+    "p",
+    "Cyber Essentials alignment"
+   ],
+   [
+    "p",
+    "Strong"
+   ],
+   [
+    "p",
+    "Moderate"
+   ],
+   [
+    "p",
+    "Moderate"
+   ],
+   [
+    "p",
+    "For schools already using — or moving to — Microsoft 365 for Education, Intune is the clear choice. If you're on Microsoft 365 A3 or A5 licensing, you likely already have access to Intune at no extra cost."
+   ],
+   [
+    "h3",
+    "How to Implement Microsoft Intune in Your School"
+   ],
+   [
+    "p",
+    "Getting started with Intune doesn't need to be complicated, but it does need to be done properly. Here's a straightforward path:"
+   ],
+   [
+    "p",
+    "1. Licensing check Confirm your Microsoft 365 plan includes Intune (A3 and A5 do; A1 has limited MDM features). If you're unsure, we can check this for you."
+   ],
+   [
+    "p",
+    "2. Azure Active Directory setup Intune works with Azure AD (now called Microsoft Entra ID). Your school user accounts need to be properly configured here before enrolment."
+   ],
+   [
+    "p",
+    "3. Define your policies Before enrolling devices, agree what your policies should be — password requirements, app restrictions, content filters, compliance rules. This is where experience counts; getting policies right first time saves hours of rework."
+   ],
+   [
+    "p",
+    "4. Enrol devices Devices can be enrolled manually, via Autopilot (for new Windows devices), or through Apple School Manager / Google Zero-Touch for other platforms. For existing device fleets, DCAD can manage bulk enrolment."
+   ],
+   [
+    "p",
+    "5. Deploy apps and configurations Once enrolled, apps and settings are pushed automatically. Devices are ready to use — correctly configured — without manual setup."
+   ],
+   [
+    "p",
+    "6. Ongoing monitoring The Intune admin console gives you a live compliance dashboard. DCAD can manage this on your behalf as part of a managed service, alerting you to issues before they become problems."
+   ],
+   [
+    "h3",
+    "Ready to Take Control of Your School's Devices?"
+   ],
+   [
+    "p",
+    "Whether you're a nursery with a handful of tablets, a primary school with a mixed device fleet or a multi-academy trust managing devices across multiple sites — Microsoft Intune can transform how your school manages technology."
+   ],
+   [
+    "p",
+    "At DCAD, we've been supporting schools across Hertfordshire and Essex since 2003. We're a Microsoft 365 partner with hands-on experience deploying Intune in real school environments — from small nurseries like Tenterfield right through to larger academy settings."
+   ],
+   [
+    "p",
+    "Speak to a Microsoft 365 expert at DCAD today."
+   ],
+   [
+    "p",
+    "No jargon. No sales team. Just Darren and Martin, who'll give you an honest assessment of what your school needs and how we can help."
+   ],
+   [
+    "p",
+    "Get in touch with DCAD"
+   ],
+   [
+    "p",
+    "DCAD Ltd — School IT Support, Cyber Security & Microsoft 365 for Schools Across Hertfordshire & Essex"
+   ],
+   [
+    "p",
+    "Tags:"
+   ],
+   [
+    "li",
+    "School IT Support"
+   ],
+   [
+    "li",
+    "Microsoft 365"
+   ],
+   [
+    "li",
+    "Intune"
+   ],
+   [
+    "li",
+    "School Device Management"
+   ]
+  ]
+ },
+ {
+  "slug": "post-dfe-cyber-security-standards-checklist",
+  "title": "DfE Cyber Security Standards Checklist for Schools | DCAD",
+  "desc": "A plain-English checklist for school business managers on meeting the DfE's cyber security standards — what to check, who's responsible, and how to evidence it.",
+  "image": "https://static.wixstatic.com/media/11062b_bc16c48ca0984083884da5b62bf0b2ee~mv2.jpg/v1/fill/w_2000,h_1333,al_c,q_90,usm_0.66_1.00_0.01/11062b_bc16c48ca0984083884da5b62bf0b2ee~mv2.jpg",
+  "date": "2026-06-30",
+  "modified": "2026-06-30",
+  "blocks": [
+   [
+    "p",
+    "If you're a school business manager, bursar, or office manager who's just been told \"cyber security is now part of your job,\" you're not alone. The Department for Education's digital and technology standards make cyber security a shared responsibility across the senior leadership team — not something that sits quietly with whoever does IT on a Tuesday afternoon."
+   ],
+   [
+    "p",
+    "The trouble is that the official guidance is thorough, but it's written for people who already know what a firewall does. This post strips it back into a working checklist you can actually take to a leadership meeting or governors' update."
+   ],
+   [
+    "h2",
+    "Why this has landed on your desk"
+   ],
+   [
+    "p",
+    "Cyber security standards are one of six core digital and technology standards the DfE expects every school and college to be working towards by 2030. They sit alongside standards for broadband, wireless networks, network switches, filtering and monitoring, and digital leadership — and like the others, they're not just an IT problem. The DfE is explicit that meeting the standard depends on the senior leadership team, business professionals, the designated safeguarding lead, the data protection officer and IT support all playing a part, not IT working in isolation."
+   ],
+   [
+    "p",
+    "That's why, increasingly, it's the SBM who ends up coordinating the paper trail: pulling together evidence for governors, briefing auditors, and chasing IT support (internal or outsourced) to confirm what's actually in place."
+   ],
+   [
+    "h2",
+    "The checklist"
+   ],
+   [
+    "p",
+    "Use this as a working document rather than a one-off tick-list — most of these need revisiting annually, and some termly."
+   ],
+   [
+    "p",
+    "1. Risk assessment Has a cyber risk assessment been carried out in the last 12 months? It should be repeated annually as a minimum, and sooner if there's a significant change to your systems, a near miss, or a confirmed incident. Findings need to be reported to governors or trustees as part of normal risk management, not filed and forgotten."
+   ],
+   [
+    "p",
+    "2. Multi-factor authentication (MFA) Is MFA switched on for every account with access to personal, financial or sensitive data — including senior leaders, finance staff, and anyone in IT support, internal or external? This now extends to cloud services such as your MIS, email platform and safeguarding tools, not just on-site logins."
+   ],
+   [
+    "p",
+    "3. Password policy Where MFA genuinely can't be used, is there a documented policy requiring stronger passwords in its place? Has this been communicated to staff, not just written down somewhere?"
+   ],
+   [
+    "p",
+    "4. Firewalls and device security Is every device on the network — including staff laptops used at home and any BYOD devices in scope — sitting behind a properly configured firewall? Are firewall logs actually being checked, not just collected?"
+   ],
+   [
+    "p",
+    "5. Patching and updates Is there a defined process (and timescale) for applying security updates, and is it being followed in practice? The expectation has tightened recently: delays in applying critical or high-risk patches are no longer treated as acceptable, so \"we'll get to it\" isn't a process."
+   ],
+   [
+    "p",
+    "6. Backups Do you have a documented, reviewed backup plan covering all your data — including anything held in cloud services? You need to know what's backed up, how often, how it would be restored, and how long you could realistically operate without each system in a worst-case scenario. This should sit in your information asset register, alongside what data you hold and why."
+   ],
+   [
+    "p",
+    "7. User account management Is there a clear process — agreed between HR/business professionals and IT — for creating and removing accounts as staff join, leave, or change role? Stale accounts belonging to people who left two terms ago are a common and entirely avoidable weakness."
+   ],
+   [
+    "p",
+    "8. Staff training Has everyone with network access completed basic cyber security training in the last year, including new starters as part of induction? It should cover phishing, password habits, social engineering and the risks of removable media — and it needs repeating, not done once and ticked off forever."
+   ],
+   [
+    "p",
+    "9. Cyber response plan Is there a written response plan for a cyber incident, sitting within your business continuity and disaster recovery plan? If you hold Risk Protection Arrangement (RPA) cover, this isn't optional — it's a condition of cover."
+   ],
+   [
+    "p",
+    "10. Reporting routes Does everyone involved know who to contact if something goes wrong? Incidents and near misses should be logged internally, and confirmed breaches reported to Action Fraud, the DfE's sector cyber team, and — where there's a high-risk data breach — the ICO within 72 hours."
+   ],
+   [
+    "p",
+    "11. Cyber Essentials Cyber Essentials certification is a condition of funding for colleges and special post-16 institutions. It's not currently mandatory for schools, but it maps closely onto several of the standards above and is increasingly treated as a baseline expectation by trustees, auditors and insurers alike."
+   ],
+   [
+    "h2",
+    "What \"good\" looks like at governor level"
+   ],
+   [
+    "p",
+    "Governors and trustees don't need the technical detail — they need assurance. In practice, that means being able to answer three questions confidently at any point in the year: when was risk last assessed, what would happen if a key system went down tomorrow, and who is responsible for each item on the list above. If those answers take more than a phone call to find, that's usually the first thing worth fixing."
+   ],
+   [
+    "h2",
+    "Where this gets difficult without dedicated IT support"
+   ],
+   [
+    "p",
+    "Most of this checklist is straightforward to state and genuinely hard to maintain without someone keeping it current — patch levels change weekly, staff turnover affects account management constantly, and backup configurations drift if nobody's watching them. For schools without an in-house IT team, this is exactly the gap a managed IT support partner is meant to fill: not just fixing things when they break, but keeping the evidence trail current so you're never scrambling before an audit or governors' meeting."
+   ],
+   [
+    "p",
+    "DCAD works with nurseries, primary and secondary schools, academies and trusts across Hertfordshire and Essex, helping business managers meet the DfE standards without needing to become cyber security experts themselves. If you'd like a straightforward review of where your school currently stands against this checklist,"
+   ],
+   [
+    "p",
+    "get in touch for a free consultation."
+   ],
+   [
+    "p",
+    "Sources: Department for Education, Meeting digital and technology standards in schools and colleges — cyber security standards, GOV.UK."
+   ]
+  ]
+ },
+ {
+  "slug": "school-it-support-hertfordshire",
+  "title": "Why Schools in Hertfordshire Need Specialist IT Support",
+  "desc": "General IT companies don't understand schools. Discover why Hertfordshire schools need a specialist IT partner who knows DfE standards, KCSIE and the realities of education IT.",
+  "image": "",
+  "date": "2026-05-21",
+  "modified": "2026-06-16",
+  "blocks": [
+   [
+    "p",
+    "Updated: Jun 16"
+   ],
+   [
+    "h3",
+    "Schools Aren't Businesses — So Why Treat Their IT That Way?"
+   ],
+   [
+    "p",
+    "When a pipe bursts, you call a plumber. When a tooth aches, you see a dentist. You wouldn't call a general handyman and hope for the best. Yet when it comes to IT support, many schools in Hertfordshire still rely on generalist providers — companies that support accountancy firms, retailers and local businesses alongside their school contracts."
+   ],
+   [
+    "p",
+    "The problem? Schools aren't businesses. The IT challenges they face, the regulations they must meet and the consequences of getting it wrong are entirely different. A missed Windows update at a logistics company is an inconvenience. The same oversight in a school can mean failing a safeguarding audit, a data breach involving pupil records, or devices that grind to a halt on exam day."
+   ],
+   [
+    "p",
+    "This post explains why specialist education IT support isn't a luxury — it's a necessity."
+   ],
+   [
+    "h3",
+    "What the DfE Now Expects from School IT"
+   ],
+   [
+    "p",
+    "The landscape of school IT compliance has shifted significantly. The Department for Education has published digital and technology standards that set out clear expectations for every school and college in England — covering network infrastructure, cyber security, filtering and monitoring, wireless networking, broadband and digital leadership and governance."
+   ],
+   [
+    "p",
+    "These aren't suggestions. The DfE expects all schools, colleges and multi-academy trusts to be actively working towards meeting these standards, with a target of full compliance by 2030. The standards are regularly updated — most recently in October 2024 — and they place a direct responsibility on whoever provides your IT support to understand and help you meet them."
+   ],
+   [
+    "p",
+    "Schools are also required to assign a senior leadership team member to oversee digital technology, maintain up-to-date asset registers, incorporate IT into their disaster recovery planning, and produce a digital technology strategy that is reviewed every year."
+   ],
+   [
+    "p",
+    "That's a significant compliance burden — and it falls on your IT provider as much as your leadership team. A generalist who has never read the DfE guidance cannot support you with any of it."
+   ],
+   [
+    "h3",
+    "Safeguarding Isn't Optional — and It's Increasingly Technical"
+   ],
+   [
+    "p",
+    "Perhaps the starkest difference between school IT and business IT is safeguarding. Keeping Children Safe in Education — known as KCSIE — is statutory guidance from the DfE that sets out the legal requirements for safeguarding children in schools and colleges across England. It is updated annually and compliance is not optional."
+   ],
+   [
+    "p",
+    "From an IT perspective, KCSIE has direct and specific implications for how your school's technology must be configured. Schools are legally required to have appropriate filtering in place to prevent pupils accessing harmful content, and appropriate monitoring to detect and respond to safeguarding concerns. These aren't features you can switch on and forget — they require proper configuration, regular review and an IT partner who understands what \"appropriate\" actually means in a school context."
+   ],
+   [
+    "p",
+    "The most recent updates to KCSIE have also expanded the definition of online risks to include disinformation, misinformation and conspiracy theories as recognised safeguarding harms. The technical expectations placed on schools continue to rise year on year."
+   ],
+   [
+    "p",
+    "Your Designated Safeguarding Lead needs to be able to rely on your IT systems. A generalist provider maintaining a letting agency's network has no reason to understand any of this. An education specialist builds their entire service around it."
+   ],
+   [
+    "h3",
+    "Where Generalist IT Support Falls Short"
+   ],
+   [
+    "p",
+    "We speak to school business managers and headteachers regularly who have inherited IT contracts with generalist providers. The same issues come up time and again:"
+   ],
+   [
+    "p",
+    "They don't know the compliance landscape. DfE standards, KCSIE, Cyber Essentials, UK GDPR in an education context — generalist providers are often unaware of these requirements, let alone equipped to help you meet them."
+   ],
+   [
+    "p",
+    "They don't understand how schools work. Generalist providers schedule maintenance windows during business hours. They don't appreciate that 8:45am on a Monday is the worst possible time for an update to push. They've never heard of SATs week, don't understand OFSTED readiness pressures, and aren't prepared for the September setup surge that every school faces."
+   ],
+   [
+    "p",
+    "Their response times don't fit school needs. A four-hour response window might be acceptable for a small business. For a school with 300 pupils and an exam starting in 45 minutes, it isn't."
+   ],
+   [
+    "p",
+    "They can't advise on education-specific systems. SIMS, Arbor, Bromcom, Microsoft 365 for Education licensing, Apple School Manager, MAT-wide infrastructure — generalist providers aren't equipped to advise on any of it."
+   ],
+   [
+    "p",
+    "They don't connect IT to the wider school. Safeguarding, SEND, administration, finance, governor reporting — school IT touches every part of the organisation in ways that business IT simply doesn't. A good education IT partner understands that context."
+   ],
+   [
+    "h3",
+    "Case Study: NET Academies Trust"
+   ],
+   [
+    "p",
+    "NET Academies Trust is a multi-academy trust that came to DCAD needing consistent, reliable IT support across multiple sites — the kind of joined-up provision that a generalist provider simply couldn't deliver at scale."
+   ],
+   [
+    "p",
+    "Working with DCAD, the trust benefited from a single point of contact who understood their environment across every school in the group. Infrastructure was standardised, Microsoft 365 was deployed and managed centrally, and safeguarding and compliance requirements were addressed consistently rather than school by school."
+   ],
+   [
+    "p",
+    "For a MAT, the stakes of getting IT wrong are multiplied across every site. Having a specialist partner who understands multi-school environments — and takes responsibility for compliance across all of them — is the difference between a well-run trust and one that's permanently firefighting."
+   ],
+   [
+    "h3",
+    "What to Look for in a School IT Provider"
+   ],
+   [
+    "p",
+    "If you're reviewing your current IT support, a genuine education specialist should be able to demonstrate all of the following:"
+   ],
+   [
+    "p",
+    "Clear knowledge of the DfE digital and technology standards and how to meet them"
+   ],
+   [
+    "p",
+    "Experience configuring filtering and monitoring solutions that satisfy KCSIE requirements"
+   ],
+   [
+    "p",
+    "Proven capability with Microsoft 365 for Education and/or Google Workspace for Education"
+   ],
+   [
+    "p",
+    "Familiarity with school MIS platforms such as SIMS, Arbor and Bromcom"
+   ],
+   [
+    "p",
+    "Experience across the full range of settings — nurseries, primaries, secondaries, academies and MATs"
+   ],
+   [
+    "p",
+    "Cyber Essentials guidance and support with certification"
+   ],
+   [
+    "p",
+    "Response times and service levels built around the school day and academic calendar"
+   ],
+   [
+    "p",
+    "Named contacts who know your school — not a rotating helpdesk"
+   ],
+   [
+    "p",
+    "That last point is worth emphasising. At DCAD, every client works directly with Darren or Martin. Not an account manager who disappears after the contract is signed. Not a first-line operative who logs a ticket and moves on. The people who answer your call are the people who know your school — and have done since 2003."
+   ],
+   [
+    "h3",
+    "Looking for our full range of Hertfordshire school services? Visit our dedicated Hertfordshire School IT Support Page"
+   ],
+   [
+    "p",
+    "Tags:"
+   ],
+   [
+    "li",
+    "School IT Support"
+   ],
+   [
+    "li",
+    "Microsoft 365"
+   ],
+   [
+    "li",
+    "Safeguarding"
+   ],
+   [
+    "li",
+    "Hertfordshire"
+   ],
+   [
+    "li",
+    "DfE Standards"
+   ]
+  ]
+ }
+]
