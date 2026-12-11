@@ -28,7 +28,7 @@ PHONE = "03300 553 993"
 PHONE_HREF = "tel:03300553993"
 EMAIL = "info@dcad.co.uk"
 HELPDESK = "https://dcad.freshdesk.com/support/home"
-REMOTE = "https://get.teamviewer.com/6mdpqah"
+REMOTE = "assets/TeamViewerQS.exe"
 LINKEDIN = "http://www.linkedin.com/company/dcad-limited/"
 
 # Formspree form id (https://formspree.io > New Form > copy the id after /f/).
@@ -275,7 +275,7 @@ PROCESS = [
 PILLARS = [
     ("01", "Managed Services",
      "Dedicated helpdesk, remote and on-site support, proactive monitoring, patching and lifecycle management. You call, an engineer answers.",
-     ["Fast-response support across all four counties", "Microsoft 365 &amp; Google Workspace experts", "MDM: Intune, Jamf, Google"],
+     ["Fast-response support across all four areas", "Microsoft 365 &amp; Google Workspace experts", "MDM: Intune, Jamf, Google"],
      "managed-services.html"),
     ("02", "Technical Infrastructure",
      "Switching, cabling, Wi-Fi, servers, cloud and the classroom hardware that teaching depends on — designed to scale and built to last.",
@@ -625,7 +625,7 @@ def chrome(active=""):
 %s
     </nav>
     <div class="head__cta">
-      <a class="btn btn--ghost" href="%s" target="_blank" rel="noopener">Remote support</a>
+      <a class="btn btn--ghost" href="%s" download>Remote support</a>
       <a class="btn btn--solid" href="contact.html">Free consultation</a>
     </div>
     <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span><span></span></button>
@@ -940,7 +940,7 @@ def contact_page():
           <li><span>Phone</span><a href="%s">%s</a></li>
           <li><span>Email</span><a href="mailto:%s">%s</a></li>
           <li><span>Help desk</span><a href="%s" target="_blank" rel="noopener">dcad.freshdesk.com</a></li>
-          <li><span>Remote support</span><a href="%s" target="_blank" rel="noopener">Get TeamViewer QuickSupport</a></li>
+          <li><span>Remote support</span><a href="%s" download>Download TeamViewer QuickSupport</a></li>
           <li><span>Message us</span><a class="contact__wa" href="%s" target="_blank" rel="noopener">WhatsApp &nearr;</a></li>
           <li><span>Coverage</span><p>Hertfordshire, Essex, Cambridgeshire &amp; London — nurseries, primary, secondary, MATs and colleges</p></li>
         </ul>
@@ -1014,12 +1014,13 @@ def contact_page():
 
 def hot_tag(s):
     l, t, w, h = s["box"]
+    cx, cy = l + w / 2, t + h / 2
     title = s["title"].replace("&amp;", "&")
     return ('        <a class="hot" data-slug="%s" data-accent="%s" href="%s.html"\n'
             '           aria-label="%s" title="%s"\n'
-            '           style="left:%.4f%%;top:%.4f%%;width:%.4f%%;height:%.4f%%">\n'
+            '           style="left:%.4f%%;top:%.4f%%;width:%.4f%%;height:%.4f%%;--cx:%.4f%%;--cy:%.4f%%">\n'
             '          <span class="hot__num">%s</span>\n'
-            '        </a>') % (s["slug"], s["accent"], s["slug"], title, title, l, t, w, h, s["num"])
+            '        </a>') % (s["slug"], s["accent"], s["slug"], title, title, l, t, w, h, cx, cy, s["num"])
 
 
 def tile_tag(s):
@@ -1137,7 +1138,7 @@ def areas_section():
         <header class="sec-head reveal">
           <p class="eyebrow">Areas we cover</p>
           <h2>Hertfordshire, Essex, Cambridgeshire &amp; London</h2>
-          <p class="sec-sub">Remote-first support for every school in these four counties, with on-site visits planned around your timetable. Same engineers, same thirteen services, same RAG reporting.</p>
+          <p class="sec-sub">Remote-first support for every school across these four areas, with on-site visits planned around your timetable. Same engineers, same thirteen services, same RAG reporting.</p>
         </header>
         <div class="areas__grid reveal">
 %s
@@ -1685,17 +1686,19 @@ def index_page():
     <header class="sec-head reveal">
       <p class="eyebrow">Explore the school</p>
       <h2>Select any labelled area to discover more</h2>
-      <p class="sec-sub">Hover a service below and its area lights up on the campus; click to open the full service page. On a phone, use the service list underneath the map.</p>
+      <p class="sec-sub">Hover a service and its area lights up on the campus; tap or click it to open the full service page. On a phone, swipe the map sideways and tap a numbered marker.</p>
     </header>
 
     <div class="mapwrap reveal">
       <div class="map" id="schoolMap">
-        <img src="assets/school.webp" width="1536" height="1024"
-             alt="Cutaway illustration of a school campus with thirteen labelled IT, security and governance service areas">
+        <div class="map__inner">
+          <img src="assets/school.webp" width="1536" height="1024"
+               alt="Cutaway illustration of a school campus with thirteen labelled IT, security and governance service areas">
 %s
+        </div>
       </div>
       <p class="map-hint"><span class="map-hint__dot"></span> <span id="zoneLabel">Thirteen services, one joined-up view of your site</span></p>
-      <p class="map-note">Small screen? The service cards below open the same pages.</p>
+      <p class="map-note">Swipe the map sideways, then tap any numbered marker to open that service.</p>
     </div>
   </div>
 </section>
@@ -1802,9 +1805,6 @@ def index_page():
   </div>
 </section>
 
-<!-- ============ ADVICE & GUIDES ============ -->
-%s
-
 <!-- ============ CTA BAND ============ -->
 <section class="band">
   <div class="wrap band__in reveal">
@@ -1829,7 +1829,7 @@ def index_page():
             "DCAD school IT support, cyber security and safeguarding. IT audits with RAG reports for governors, serving Herts, Essex, Cambridgeshire &amp; London since 2003.",
             path="", jsonld=[org_ld(), website_ld()]),
          chrome("index.html#map"), HELPDESK, hots, tiles, pillars, audit_section(), areas_section(), steps,
-         PHONE_HREF, PHONE, EMAIL, logos, cases, blog_section(), FOOTER)
+         PHONE_HREF, PHONE, EMAIL, logos, cases, FOOTER)
 
 
 FAVICON = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">

@@ -143,6 +143,7 @@ section{padding-block:clamp(52px,6.5vw,100px)}
 .how{background:linear-gradient(180deg,#fff,var(--bg))}
 .mapwrap{background:#fff;border:1px solid var(--line);border-radius:26px;padding:14px;box-shadow:var(--shadow-lg)}
 .map{position:relative;line-height:0;border-radius:18px;overflow:hidden}
+.map__inner{position:relative;line-height:0}
 .map img{display:block;width:100%;height:auto}
 .hot{
   position:absolute;border:2px solid transparent;border-radius:14px;background:transparent;
@@ -152,6 +153,10 @@ section{padding-block:clamp(52px,6.5vw,100px)}
   position:absolute;top:6px;left:6px;font-size:.66rem;font-weight:800;letter-spacing:.06em;
   color:#fff;background:color-mix(in srgb,var(--ac,var(--teal)) 85%,#0000 0%);padding:.15rem .4rem;border-radius:7px;
   opacity:0;transform:translateY(-4px);transition:.2s ease
+}
+.map__inner::after{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .25s ease;
+  background:linear-gradient(270deg,rgba(6,24,46,.35),transparent 12%)
 }
 .map.has-focus .hot:not(.lit){opacity:.35}
 .hot.lit,.hot:hover,.hot:focus-visible{
@@ -342,9 +347,19 @@ section.services--light .eyebrow{color:#7ef3e0;background:rgba(126,243,224,.14)}
   .phead__ico{position:static;margin-bottom:1rem}
 }
 @media (max-width:860px){
-  .hot{display:none}
+  .map{overflow-x:auto;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;box-shadow:none}
+  .map__inner{width:680px}
+  .map img{width:680px;max-width:none}
+  .map__inner::after{opacity:1}
+  .hot{border-radius:12px}
+  .hot .hot__num{
+    top:50%;left:50%;transform:translate(-50%,-50%);
+    width:38px;height:38px;padding:0;border-radius:50%;
+    display:grid;place-items:center;font-size:.86rem;opacity:.95;
+    box-shadow:0 4px 12px rgba(6,24,46,.35),0 0 0 3px rgba(255,255,255,.85)
+  }
+  .hot:active{background:color-mix(in srgb,var(--ac,var(--teal)) 28%,transparent)}
   .map-note{display:block}
-  .map{box-shadow:none}
 }
 @media (max-width:760px){
   .pillars{grid-template-columns:1fr}
