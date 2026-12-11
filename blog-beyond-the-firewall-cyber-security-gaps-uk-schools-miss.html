@@ -144,7 +144,7 @@
       <a href="contact.html">Contact</a>
     </nav>
     <div class="head__cta">
-      <a class="btn btn--ghost" href="assets/TeamViewerQS.exe" download>Remote support</a>
+      <a class="btn btn--ghost" href="assets/TeamViewerQS.exe" data-rs-open>Remote support</a>
       <a class="btn btn--solid" href="contact.html">Free consultation</a>
     </div>
     <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span><span></span></button>
@@ -294,6 +294,43 @@
     <span class="wa__ping" aria-hidden="true"></span>
     <span class="wa__tip">Chat on WhatsApp</span>
   </button>
+</div>
+<!-- ============ REMOTE SUPPORT CHOOSER ============ -->
+<div class="rs" id="rs" hidden>
+  <div class="rs__scrim" data-rs-close></div>
+  <div class="rs__panel" role="dialog" aria-modal="true" aria-labelledby="rsTitle">
+    <header class="rs__head">
+      <div>
+        <p class="rs__eyebrow">Remote support</p>
+        <h2 id="rsTitle">Which device do you need help with?</h2>
+        <p class="rs__sub">Pick your device and we&rsquo;ll show the quickest way in. Still stuck? Call <a href="tel:03300553993">03300 553 993</a> and you&rsquo;ll get an engineer.</p>
+      </div>
+      <button class="rs__close" type="button" data-rs-close aria-label="Close">&times;</button>
+    </header>
+
+    <div class="rs__grid">
+      <section class="rs__card" data-accent="blue">
+        <h3>Windows PC or laptop</h3>
+        <p class="rs__rec"><span class="rs__badge">No download</span> Quick Assist is already built into Windows 10 &amp; 11.</p>
+        <ol class="rs__steps">
+          <li>Press the Windows key, type <strong>Quick Assist</strong>, press Enter.</li>
+          <li>Click <strong>Get help</strong> and read us the 6-digit code.</li>
+          <li>Click <strong>Allow</strong> when the screen-share prompt appears.</li>
+        </ol>
+        <p class="rs__alt">Or use TeamViewer instead:</p>
+        <a class="btn btn--solid btn--block" href="assets/TeamViewerQS.exe" download>Download for Windows</a>
+      </section>
+
+      <section class="rs__card" data-accent="teal">
+        <h3>Mac</h3>
+        <p class="rs__rec"><span class="rs__badge">Download</span> TeamViewer QuickSupport for macOS.</p>
+        <a class="btn btn--solid btn--block" href="https://download.teamviewer.com/download/TeamViewerQS.dmg" target="_blank" rel="noopener">Download for Mac</a>
+        <p class="rs__note"><strong>First time only:</strong> right-click the file and choose <em>Open</em> to get past Gatekeeper, then in <em>System Settings &rsaquo; Privacy &amp; Security</em> allow <strong>Screen Recording</strong> and <strong>Accessibility</strong>. Without both, we see a black screen.</p>
+      </section>
+    </div>
+
+    <p class="rs__foot">On a school Chromebook or tablet? Call us first &mdash; we support those from the management console, so there is nothing for you to install.</p>
+  </div>
 </div>
 <script src="js/main.js"></script>
 </body>

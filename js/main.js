@@ -180,6 +180,41 @@
     });
   }
 
+  /* ---------- remote support device chooser ---------- */
+  var rs = document.getElementById("rs");
+  if (rs) {
+    var rsOpen = false;
+    var rsLast = null;
+
+    function rsShow() {
+      rsLast = document.activeElement;
+      rs.hidden = false;
+      rsOpen = true;
+      document.body.classList.add("no-scroll");
+      var first = rs.querySelector(".rs__card a, .rs__card button");
+      if (first) first.focus();
+    }
+    function rsHide() {
+      rs.hidden = true;
+      rsOpen = false;
+      document.body.classList.remove("no-scroll");
+      if (rsLast && rsLast.focus) rsLast.focus();
+    }
+
+    Array.prototype.forEach.call(document.querySelectorAll("[data-rs-open]"), function (t) {
+      t.addEventListener("click", function (e) {
+        e.preventDefault();
+        rsShow();
+      });
+    });
+    Array.prototype.forEach.call(rs.querySelectorAll("[data-rs-close]"), function (t) {
+      t.addEventListener("click", rsHide);
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && rsOpen) rsHide();
+    });
+  }
+
   /* ---------- WhatsApp chat widget ---------- */
   var wa = document.getElementById("wa");
   if (wa) {
